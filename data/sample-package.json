@@ -1,0 +1,260 @@
+{
+ "format": "oll-eng-package",
+ "formatVersion": 1,
+ "id": "sample",
+ "version": "1.0.0",
+ "title": "Образец пакета: девять видов заданий",
+ "knownWords": [
+  "i",
+  "he",
+  "she",
+  "it",
+  "we",
+  "they",
+  "the",
+  "a",
+  "in",
+  "at",
+  "my",
+  "and",
+  "to",
+  "with",
+  "is",
+  "are"
+ ],
+ "verbs": {
+  "start": {
+   "s": "starts",
+   "past": "started",
+   "ing": "starting"
+  },
+  "meet": {
+   "s": "meets",
+   "past": "met",
+   "ing": "meeting"
+  }
+ },
+ "lessons": [
+  {
+   "id": "S01",
+   "version": "1.0.0",
+   "title": "Образец урока",
+   "goal": "Посмотреть, как выглядит каждый вид задания.",
+   "minutes": "5",
+   "words": [
+    {
+     "en": "start",
+     "ru": "начинать"
+    },
+    {
+     "en": "meet",
+     "ru": "встречаться"
+    },
+    {
+     "en": "shoot",
+     "ru": "съёмка"
+    },
+    {
+     "en": "team",
+     "ru": "команда"
+    },
+    {
+     "en": "client",
+     "ru": "клиент"
+    },
+    {
+     "en": "morning",
+     "ru": "утро"
+    },
+    {
+     "en": "studio",
+     "ru": "студия"
+    },
+    {
+     "en": "call",
+     "ru": "созвон"
+    },
+    {
+     "en": "ten",
+     "ru": "десять"
+    },
+    {
+     "en": "every",
+     "ru": "каждый"
+    },
+    {
+     "en": "day",
+     "ru": "день"
+    },
+    {
+     "en": "together",
+     "ru": "вместе"
+    }
+   ],
+   "stages": [
+    {
+     "id": "all",
+     "name": "Все виды",
+     "minutes": 5,
+     "steps": [
+      {
+       "id": "s1",
+       "type": "choice",
+       "who": {
+        "text": "The call",
+        "type": "it"
+       },
+       "verb": "start",
+       "text": "The call ___ at ten every day.",
+       "options": [
+        "start",
+        "starts"
+       ],
+       "answers": [
+        "starts"
+       ],
+       "full": "The call starts at ten every day.",
+       "ru": "Созвон начинается в десять каждый день.",
+       "why": "Созвон один, это it. Поэтому starts."
+      },
+      {
+       "id": "s2",
+       "type": "input",
+       "who": {
+        "text": "We",
+        "type": "we"
+       },
+       "verb": "meet",
+       "text": "We ___ every morning.",
+       "answers": [
+        "meet"
+       ],
+       "full": "We meet every morning.",
+       "ru": "Мы встречаемся каждое утро.",
+       "why": "Мы это we. Поэтому meet."
+      },
+      {
+       "id": "s3",
+       "type": "transform",
+       "who": {
+        "text": "she",
+        "type": "she"
+       },
+       "verb": "meet",
+       "task": "Замени they на she",
+       "text": "They meet the client every day.",
+       "answers": [
+        "She meets the client every day."
+       ],
+       "ru": "Она встречается с клиентом каждый день.",
+       "why": "Теперь речь про неё. Поэтому meets."
+      },
+      {
+       "id": "s4",
+       "type": "correct",
+       "who": {
+        "text": "The team",
+        "type": "it"
+       },
+       "verb": "start",
+       "keep": "The team",
+       "text": "The team start at ten every day.",
+       "hasError": true,
+       "answers": [
+        "The team starts at ten every day."
+       ],
+       "ru": "Команда начинает в десять каждый день.",
+       "why": "В американском английском команда это it. Поэтому starts."
+      },
+      {
+       "id": "s5",
+       "type": "translate",
+       "who": {
+        "text": "We",
+        "type": "we"
+       },
+       "verb": "start",
+       "text": "Мы начинаем вместе каждое утро.",
+       "answers": [
+        "We start together every morning.",
+        "Every morning we start together."
+       ],
+       "ru": "Мы начинаем вместе каждое утро.",
+       "why": "Мы это we. Поэтому start."
+      },
+      {
+       "id": "s6",
+       "type": "audio",
+       "task": "О ком фраза?",
+       "options": [
+        "О клиенте",
+        "О команде"
+       ],
+       "answers": [
+        "О клиенте"
+       ],
+       "full": "The client meets the team in the studio.",
+       "ru": "Клиент встречается с командой в студии.",
+       "why": "Встречается клиент: The client meets."
+      },
+      {
+       "id": "s7",
+       "type": "text",
+       "task": "Где съёмка?",
+       "text": "The shoot is in the studio. The team and the client meet at ten.",
+       "options": [
+        "В студии",
+        "У клиента"
+       ],
+       "answers": [
+        "В студии"
+       ],
+       "ru": "Съёмка в студии. Команда и клиент встречаются в десять.",
+       "why": "В тексте: The shoot is in the studio."
+      },
+      {
+       "id": "s8",
+       "type": "dialog",
+       "task": "Когда созвон?",
+       "lines": [
+        {
+         "who": "Ann",
+         "en": "The call is at ten.",
+         "ru": "Созвон в десять."
+        },
+        {
+         "who": "Max",
+         "en": "The client is in the studio.",
+         "ru": "Клиент в студии."
+        }
+       ],
+       "options": [
+        "В десять",
+        "Утром каждый день"
+       ],
+       "answers": [
+        "В десять"
+       ],
+       "ru": "Созвон в десять. Клиент в студии.",
+       "why": "Энн говорит: The call is at ten."
+      },
+      {
+       "id": "s9",
+       "type": "free",
+       "mode": "own",
+       "task": "Расскажи, с кем ты встречаешься по работе",
+       "situation": "Напиши одну фразу.",
+       "verbs": [
+        "meet",
+        "start"
+       ],
+       "sample": "I meet my client every morning.",
+       "ru": "Я встречаюсь с клиентом каждое утро.",
+       "why": "Проверь, о ком говоришь и нужна ли s."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

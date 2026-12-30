@@ -1,0 +1,1090 @@
+{
+ "format": "oll-eng-verbs",
+ "version": "1.0.0",
+ "source": "WordNet 3.x, список исключений verb.exc (Princeton University)",
+ "verbs": [
+  {
+   "id": "be",
+   "base": "be",
+   "past": "was, were",
+   "pp": "been",
+   "ru": "быть, находиться",
+   "ex": "I was home last night.",
+   "exRu": "Вчера вечером я был дома.",
+   "note": "I, he, she, it → was. You, we, they → were.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-be-base.mp3",
+    "past": "audio/v-be-past.mp3",
+    "pp": "audio/v-be-pp.mp3",
+    "ex": "audio/v-be-ex.mp3"
+   }
+  },
+  {
+   "id": "become",
+   "base": "become",
+   "past": "became",
+   "pp": "become",
+   "ru": "становиться",
+   "ex": "He became a director.",
+   "exRu": "Он стал режиссёром.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-become-base.mp3",
+    "past": "audio/v-become-past.mp3",
+    "pp": "audio/v-become-pp.mp3",
+    "ex": "audio/v-become-ex.mp3"
+   }
+  },
+  {
+   "id": "begin",
+   "base": "begin",
+   "past": "began",
+   "pp": "begun",
+   "ru": "начинать, начинаться",
+   "ex": "The meeting began late.",
+   "exRu": "Встреча началась поздно.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-begin-base.mp3",
+    "past": "audio/v-begin-past.mp3",
+    "pp": "audio/v-begin-pp.mp3",
+    "ex": "audio/v-begin-ex.mp3"
+   }
+  },
+  {
+   "id": "break",
+   "base": "break",
+   "past": "broke",
+   "pp": "broken",
+   "ru": "ломать, разбивать",
+   "ex": "I broke my phone.",
+   "exRu": "Я разбил телефон.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-break-base.mp3",
+    "past": "audio/v-break-past.mp3",
+    "pp": "audio/v-break-pp.mp3",
+    "ex": "audio/v-break-ex.mp3"
+   }
+  },
+  {
+   "id": "bring",
+   "base": "bring",
+   "past": "brought",
+   "pp": "brought",
+   "ru": "приносить",
+   "ex": "She brought her laptop.",
+   "exRu": "Она принесла ноутбук.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-bring-base.mp3",
+    "past": "audio/v-bring-past.mp3",
+    "pp": "audio/v-bring-pp.mp3",
+    "ex": "audio/v-bring-ex.mp3"
+   }
+  },
+  {
+   "id": "build",
+   "base": "build",
+   "past": "built",
+   "pp": "built",
+   "ru": "строить",
+   "ex": "They built a new studio.",
+   "exRu": "Они построили новую студию.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-build-base.mp3",
+    "past": "audio/v-build-past.mp3",
+    "pp": "audio/v-build-pp.mp3",
+    "ex": "audio/v-build-ex.mp3"
+   }
+  },
+  {
+   "id": "buy",
+   "base": "buy",
+   "past": "bought",
+   "pp": "bought",
+   "ru": "покупать",
+   "ex": "I bought a new camera.",
+   "exRu": "Я купил новую камеру.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-buy-base.mp3",
+    "past": "audio/v-buy-past.mp3",
+    "pp": "audio/v-buy-pp.mp3",
+    "ex": "audio/v-buy-ex.mp3"
+   }
+  },
+  {
+   "id": "catch",
+   "base": "catch",
+   "past": "caught",
+   "pp": "caught",
+   "ru": "ловить, успеть на",
+   "ex": "We caught the last train.",
+   "exRu": "Мы успели на последний поезд.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-catch-base.mp3",
+    "past": "audio/v-catch-past.mp3",
+    "pp": "audio/v-catch-pp.mp3",
+    "ex": "audio/v-catch-ex.mp3"
+   }
+  },
+  {
+   "id": "choose",
+   "base": "choose",
+   "past": "chose",
+   "pp": "chosen",
+   "ru": "выбирать",
+   "ex": "The client chose the blue one.",
+   "exRu": "Клиент выбрал синий.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-choose-base.mp3",
+    "past": "audio/v-choose-past.mp3",
+    "pp": "audio/v-choose-pp.mp3",
+    "ex": "audio/v-choose-ex.mp3"
+   }
+  },
+  {
+   "id": "come",
+   "base": "come",
+   "past": "came",
+   "pp": "come",
+   "ru": "приходить, приезжать",
+   "ex": "My brother came home early.",
+   "exRu": "Мой брат рано пришёл домой.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-come-base.mp3",
+    "past": "audio/v-come-past.mp3",
+    "pp": "audio/v-come-pp.mp3",
+    "ex": "audio/v-come-ex.mp3"
+   }
+  },
+  {
+   "id": "cost",
+   "base": "cost",
+   "past": "cost",
+   "pp": "cost",
+   "ru": "стоить",
+   "ex": "The ticket cost ten dollars.",
+   "exRu": "Билет стоил десять долларов.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-cost-base.mp3",
+    "past": "audio/v-cost-past.mp3",
+    "pp": "audio/v-cost-pp.mp3",
+    "ex": "audio/v-cost-ex.mp3"
+   }
+  },
+  {
+   "id": "cut",
+   "base": "cut",
+   "past": "cut",
+   "pp": "cut",
+   "ru": "резать, сокращать",
+   "ex": "I cut the scene in half.",
+   "exRu": "Я сократил сцену вдвое.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-cut-base.mp3",
+    "past": "audio/v-cut-past.mp3",
+    "pp": "audio/v-cut-pp.mp3",
+    "ex": "audio/v-cut-ex.mp3"
+   }
+  },
+  {
+   "id": "do",
+   "base": "do",
+   "past": "did",
+   "pp": "done",
+   "ru": "делать",
+   "ex": "I did the work yesterday.",
+   "exRu": "Я сделал работу вчера.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-do-base.mp3",
+    "past": "audio/v-do-past.mp3",
+    "pp": "audio/v-do-pp.mp3",
+    "ex": "audio/v-do-ex.mp3"
+   }
+  },
+  {
+   "id": "draw",
+   "base": "draw",
+   "past": "drew",
+   "pp": "drawn",
+   "ru": "рисовать",
+   "ex": "She drew a simple plan.",
+   "exRu": "Она нарисовала простой план.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-draw-base.mp3",
+    "past": "audio/v-draw-past.mp3",
+    "pp": "audio/v-draw-pp.mp3",
+    "ex": "audio/v-draw-ex.mp3"
+   }
+  },
+  {
+   "id": "drink",
+   "base": "drink",
+   "past": "drank",
+   "pp": "drunk",
+   "ru": "пить",
+   "ex": "We drank tea after dinner.",
+   "exRu": "Мы пили чай после ужина.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-drink-base.mp3",
+    "past": "audio/v-drink-past.mp3",
+    "pp": "audio/v-drink-pp.mp3",
+    "ex": "audio/v-drink-ex.mp3"
+   }
+  },
+  {
+   "id": "drive",
+   "base": "drive",
+   "past": "drove",
+   "pp": "driven",
+   "ru": "водить машину, ехать",
+   "ex": "He drove to work.",
+   "exRu": "Он поехал на работу на машине.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-drive-base.mp3",
+    "past": "audio/v-drive-past.mp3",
+    "pp": "audio/v-drive-pp.mp3",
+    "ex": "audio/v-drive-ex.mp3"
+   }
+  },
+  {
+   "id": "eat",
+   "base": "eat",
+   "past": "ate",
+   "pp": "eaten",
+   "ru": "есть, кушать",
+   "ex": "They ate at home.",
+   "exRu": "Они поели дома.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-eat-base.mp3",
+    "past": "audio/v-eat-past.mp3",
+    "pp": "audio/v-eat-pp.mp3",
+    "ex": "audio/v-eat-ex.mp3"
+   }
+  },
+  {
+   "id": "fall",
+   "base": "fall",
+   "past": "fell",
+   "pp": "fallen",
+   "ru": "падать",
+   "ex": "My phone fell on the floor.",
+   "exRu": "Мой телефон упал на пол.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-fall-base.mp3",
+    "past": "audio/v-fall-past.mp3",
+    "pp": "audio/v-fall-pp.mp3",
+    "ex": "audio/v-fall-ex.mp3"
+   }
+  },
+  {
+   "id": "feel",
+   "base": "feel",
+   "past": "felt",
+   "pp": "felt",
+   "ru": "чувствовать",
+   "ex": "I felt better this morning.",
+   "exRu": "Сегодня утром мне стало лучше.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-feel-base.mp3",
+    "past": "audio/v-feel-past.mp3",
+    "pp": "audio/v-feel-pp.mp3",
+    "ex": "audio/v-feel-ex.mp3"
+   }
+  },
+  {
+   "id": "fight",
+   "base": "fight",
+   "past": "fought",
+   "pp": "fought",
+   "ru": "бороться, драться",
+   "ex": "The two dogs fought in the yard.",
+   "exRu": "Две собаки подрались во дворе.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-fight-base.mp3",
+    "past": "audio/v-fight-past.mp3",
+    "pp": "audio/v-fight-pp.mp3",
+    "ex": "audio/v-fight-ex.mp3"
+   }
+  },
+  {
+   "id": "find",
+   "base": "find",
+   "past": "found",
+   "pp": "found",
+   "ru": "находить",
+   "ex": "I found your keys.",
+   "exRu": "Я нашёл твои ключи.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-find-base.mp3",
+    "past": "audio/v-find-past.mp3",
+    "pp": "audio/v-find-pp.mp3",
+    "ex": "audio/v-find-ex.mp3"
+   }
+  },
+  {
+   "id": "fly",
+   "base": "fly",
+   "past": "flew",
+   "pp": "flown",
+   "ru": "летать",
+   "ex": "We flew to New York.",
+   "exRu": "Мы полетели в Нью-Йорк.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-fly-base.mp3",
+    "past": "audio/v-fly-past.mp3",
+    "pp": "audio/v-fly-pp.mp3",
+    "ex": "audio/v-fly-ex.mp3"
+   }
+  },
+  {
+   "id": "forget",
+   "base": "forget",
+   "past": "forgot",
+   "pp": "forgotten",
+   "ru": "забывать",
+   "ex": "I forgot my password.",
+   "exRu": "Я забыл пароль.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-forget-base.mp3",
+    "past": "audio/v-forget-past.mp3",
+    "pp": "audio/v-forget-pp.mp3",
+    "ex": "audio/v-forget-ex.mp3"
+   }
+  },
+  {
+   "id": "get",
+   "base": "get",
+   "past": "got",
+   "pp": "gotten / got",
+   "ru": "получать, становиться, добираться",
+   "ex": "I got your message.",
+   "exRu": "Я получил твоё сообщение.",
+   "note": "США: has gotten = получил, стал (it has gotten cold). Но have got = «иметь» и have got to = «должен» и в США говорят с got. Британия: обычно got во всех значениях.",
+   "us": "got, gotten",
+   "uk": "got, got",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-get-base.mp3",
+    "past": "audio/v-get-past.mp3",
+    "pp": "audio/v-get-pp.mp3",
+    "ex": "audio/v-get-ex.mp3"
+   }
+  },
+  {
+   "id": "give",
+   "base": "give",
+   "past": "gave",
+   "pp": "given",
+   "ru": "давать",
+   "ex": "She gave me good advice.",
+   "exRu": "Она дала мне хороший совет.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-give-base.mp3",
+    "past": "audio/v-give-past.mp3",
+    "pp": "audio/v-give-pp.mp3",
+    "ex": "audio/v-give-ex.mp3"
+   }
+  },
+  {
+   "id": "go",
+   "base": "go",
+   "past": "went",
+   "pp": "gone",
+   "ru": "идти, ехать",
+   "ex": "We went to the beach.",
+   "exRu": "Мы ходили на пляж.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-go-base.mp3",
+    "past": "audio/v-go-past.mp3",
+    "pp": "audio/v-go-pp.mp3",
+    "ex": "audio/v-go-ex.mp3"
+   }
+  },
+  {
+   "id": "grow",
+   "base": "grow",
+   "past": "grew",
+   "pp": "grown",
+   "ru": "расти, выращивать",
+   "ex": "The company grew fast.",
+   "exRu": "Компания быстро выросла.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-grow-base.mp3",
+    "past": "audio/v-grow-past.mp3",
+    "pp": "audio/v-grow-pp.mp3",
+    "ex": "audio/v-grow-ex.mp3"
+   }
+  },
+  {
+   "id": "have",
+   "base": "have",
+   "past": "had",
+   "pp": "had",
+   "ru": "иметь",
+   "ex": "We had a short call.",
+   "exRu": "У нас был короткий созвон.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-have-base.mp3",
+    "past": "audio/v-have-past.mp3",
+    "pp": "audio/v-have-pp.mp3",
+    "ex": "audio/v-have-ex.mp3"
+   }
+  },
+  {
+   "id": "hear",
+   "base": "hear",
+   "past": "heard",
+   "pp": "heard",
+   "ru": "слышать",
+   "ex": "I heard a strange sound.",
+   "exRu": "Я услышал странный звук.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-hear-base.mp3",
+    "past": "audio/v-hear-past.mp3",
+    "pp": "audio/v-hear-pp.mp3",
+    "ex": "audio/v-hear-ex.mp3"
+   }
+  },
+  {
+   "id": "hold",
+   "base": "hold",
+   "past": "held",
+   "pp": "held",
+   "ru": "держать, проводить",
+   "ex": "He held the camera.",
+   "exRu": "Он держал камеру.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-hold-base.mp3",
+    "past": "audio/v-hold-past.mp3",
+    "pp": "audio/v-hold-pp.mp3",
+    "ex": "audio/v-hold-ex.mp3"
+   }
+  },
+  {
+   "id": "keep",
+   "base": "keep",
+   "past": "kept",
+   "pp": "kept",
+   "ru": "хранить, продолжать",
+   "ex": "I kept all the files.",
+   "exRu": "Я сохранил все файлы.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-keep-base.mp3",
+    "past": "audio/v-keep-past.mp3",
+    "pp": "audio/v-keep-pp.mp3",
+    "ex": "audio/v-keep-ex.mp3"
+   }
+  },
+  {
+   "id": "know",
+   "base": "know",
+   "past": "knew",
+   "pp": "known",
+   "ru": "знать",
+   "ex": "She knew the answer.",
+   "exRu": "Она знала ответ.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-know-base.mp3",
+    "past": "audio/v-know-past.mp3",
+    "pp": "audio/v-know-pp.mp3",
+    "ex": "audio/v-know-ex.mp3"
+   }
+  },
+  {
+   "id": "learn",
+   "base": "learn",
+   "past": "learned",
+   "pp": "learned",
+   "ru": "учить, узнавать",
+   "ex": "I learned ten words.",
+   "exRu": "Я выучил десять слов.",
+   "note": "США: learned, как у правильных глаголов. Британия: чаще learnt.",
+   "us": "learned, learned",
+   "uk": "learnt, learnt",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-learn-base.mp3",
+    "past": "audio/v-learn-past.mp3",
+    "pp": "audio/v-learn-pp.mp3",
+    "ex": "audio/v-learn-ex.mp3"
+   }
+  },
+  {
+   "id": "leave",
+   "base": "leave",
+   "past": "left",
+   "pp": "left",
+   "ru": "уходить, оставлять",
+   "ex": "They left at six.",
+   "exRu": "Они ушли в шесть.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-leave-base.mp3",
+    "past": "audio/v-leave-past.mp3",
+    "pp": "audio/v-leave-pp.mp3",
+    "ex": "audio/v-leave-ex.mp3"
+   }
+  },
+  {
+   "id": "lend",
+   "base": "lend",
+   "past": "lent",
+   "pp": "lent",
+   "ru": "давать взаймы",
+   "ex": "He lent me his bike.",
+   "exRu": "Он одолжил мне велосипед.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-lend-base.mp3",
+    "past": "audio/v-lend-past.mp3",
+    "pp": "audio/v-lend-pp.mp3",
+    "ex": "audio/v-lend-ex.mp3"
+   }
+  },
+  {
+   "id": "let",
+   "base": "let",
+   "past": "let",
+   "pp": "let",
+   "ru": "позволять",
+   "ex": "She let me try.",
+   "exRu": "Она дала мне попробовать.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-let-base.mp3",
+    "past": "audio/v-let-past.mp3",
+    "pp": "audio/v-let-pp.mp3",
+    "ex": "audio/v-let-ex.mp3"
+   }
+  },
+  {
+   "id": "lie",
+   "base": "lie",
+   "past": "lay",
+   "pp": "lain",
+   "ru": "лежать",
+   "ex": "The cat lay on the sofa.",
+   "exRu": "Кошка лежала на диване.",
+   "note": "Не путай с lie, lied, lied «лгать» и с lay, laid, laid «класть».",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-lie-base.mp3",
+    "past": "audio/v-lie-past.mp3",
+    "pp": "audio/v-lie-pp.mp3",
+    "ex": "audio/v-lie-ex.mp3"
+   }
+  },
+  {
+   "id": "lie2",
+   "base": "lie",
+   "past": "lied",
+   "pp": "lied",
+   "ru": "лгать, врать",
+   "ex": "He lied about the price.",
+   "exRu": "Он соврал о цене.",
+   "note": "Это правильный глагол. Он здесь, чтобы не путать его с lie, lay, lain «лежать».",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-lie2-base.mp3",
+    "past": "audio/v-lie2-past.mp3",
+    "pp": "audio/v-lie2-pp.mp3",
+    "ex": "audio/v-lie2-ex.mp3"
+   }
+  },
+  {
+   "id": "lose",
+   "base": "lose",
+   "past": "lost",
+   "pp": "lost",
+   "ru": "терять, проигрывать",
+   "ex": "I lost my notes.",
+   "exRu": "Я потерял свои заметки.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-lose-base.mp3",
+    "past": "audio/v-lose-past.mp3",
+    "pp": "audio/v-lose-pp.mp3",
+    "ex": "audio/v-lose-ex.mp3"
+   }
+  },
+  {
+   "id": "make",
+   "base": "make",
+   "past": "made",
+   "pp": "made",
+   "ru": "делать, создавать",
+   "ex": "We made a short film.",
+   "exRu": "Мы сделали короткий фильм.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-make-base.mp3",
+    "past": "audio/v-make-past.mp3",
+    "pp": "audio/v-make-pp.mp3",
+    "ex": "audio/v-make-ex.mp3"
+   }
+  },
+  {
+   "id": "mean",
+   "base": "mean",
+   "past": "meant",
+   "pp": "meant",
+   "ru": "значить, иметь в виду",
+   "ex": "I meant the second scene.",
+   "exRu": "Я имел в виду вторую сцену.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-mean-base.mp3",
+    "past": "audio/v-mean-past.mp3",
+    "pp": "audio/v-mean-pp.mp3",
+    "ex": "audio/v-mean-ex.mp3"
+   }
+  },
+  {
+   "id": "meet",
+   "base": "meet",
+   "past": "met",
+   "pp": "met",
+   "ru": "встречать, знакомиться",
+   "ex": "I met the client on Monday.",
+   "exRu": "Я встретился с клиентом в понедельник.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-meet-base.mp3",
+    "past": "audio/v-meet-past.mp3",
+    "pp": "audio/v-meet-pp.mp3",
+    "ex": "audio/v-meet-ex.mp3"
+   }
+  },
+  {
+   "id": "pay",
+   "base": "pay",
+   "past": "paid",
+   "pp": "paid",
+   "ru": "платить",
+   "ex": "They paid on time.",
+   "exRu": "Они заплатили вовремя.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-pay-base.mp3",
+    "past": "audio/v-pay-past.mp3",
+    "pp": "audio/v-pay-pp.mp3",
+    "ex": "audio/v-pay-ex.mp3"
+   }
+  },
+  {
+   "id": "put",
+   "base": "put",
+   "past": "put",
+   "pp": "put",
+   "ru": "класть, ставить",
+   "ex": "I put the lamp near the door.",
+   "exRu": "Я поставил лампу у двери.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-put-base.mp3",
+    "past": "audio/v-put-past.mp3",
+    "pp": "audio/v-put-pp.mp3",
+    "ex": "audio/v-put-ex.mp3"
+   }
+  },
+  {
+   "id": "read",
+   "base": "read",
+   "past": "read",
+   "pp": "read",
+   "ru": "читать",
+   "ex": "I read the script last night.",
+   "exRu": "Вчера вечером я прочитал сценарий.",
+   "note": "Пишется одинаково, звучит по-разному: первая форма «рид», вторая и третья «рэд».",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-read-base.mp3",
+    "past": "audio/v-read-past.mp3",
+    "pp": "audio/v-read-pp.mp3",
+    "ex": "audio/v-read-ex.mp3"
+   }
+  },
+  {
+   "id": "ride",
+   "base": "ride",
+   "past": "rode",
+   "pp": "ridden",
+   "ru": "ездить верхом, на велосипеде",
+   "ex": "She rode her bike to work.",
+   "exRu": "Она поехала на работу на велосипеде.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-ride-base.mp3",
+    "past": "audio/v-ride-past.mp3",
+    "pp": "audio/v-ride-pp.mp3",
+    "ex": "audio/v-ride-ex.mp3"
+   }
+  },
+  {
+   "id": "run",
+   "base": "run",
+   "past": "ran",
+   "pp": "run",
+   "ru": "бегать, управлять",
+   "ex": "He ran five miles.",
+   "exRu": "Он пробежал пять миль.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-run-base.mp3",
+    "past": "audio/v-run-past.mp3",
+    "pp": "audio/v-run-pp.mp3",
+    "ex": "audio/v-run-ex.mp3"
+   }
+  },
+  {
+   "id": "say",
+   "base": "say",
+   "past": "said",
+   "pp": "said",
+   "ru": "сказать",
+   "ex": "She said yes.",
+   "exRu": "Она сказала «да».",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-say-base.mp3",
+    "past": "audio/v-say-past.mp3",
+    "pp": "audio/v-say-pp.mp3",
+    "ex": "audio/v-say-ex.mp3"
+   }
+  },
+  {
+   "id": "see",
+   "base": "see",
+   "past": "saw",
+   "pp": "seen",
+   "ru": "видеть",
+   "ex": "I saw your new video.",
+   "exRu": "Я видел твоё новое видео.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-see-base.mp3",
+    "past": "audio/v-see-past.mp3",
+    "pp": "audio/v-see-pp.mp3",
+    "ex": "audio/v-see-ex.mp3"
+   }
+  },
+  {
+   "id": "sell",
+   "base": "sell",
+   "past": "sold",
+   "pp": "sold",
+   "ru": "продавать",
+   "ex": "He sold his old car.",
+   "exRu": "Он продал старую машину.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-sell-base.mp3",
+    "past": "audio/v-sell-past.mp3",
+    "pp": "audio/v-sell-pp.mp3",
+    "ex": "audio/v-sell-ex.mp3"
+   }
+  },
+  {
+   "id": "send",
+   "base": "send",
+   "past": "sent",
+   "pp": "sent",
+   "ru": "отправлять",
+   "ex": "I sent the file this morning.",
+   "exRu": "Я отправил файл сегодня утром.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-send-base.mp3",
+    "past": "audio/v-send-past.mp3",
+    "pp": "audio/v-send-pp.mp3",
+    "ex": "audio/v-send-ex.mp3"
+   }
+  },
+  {
+   "id": "set",
+   "base": "set",
+   "past": "set",
+   "pp": "set",
+   "ru": "ставить, устанавливать",
+   "ex": "We set a new date.",
+   "exRu": "Мы назначили новую дату.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-set-base.mp3",
+    "past": "audio/v-set-past.mp3",
+    "pp": "audio/v-set-pp.mp3",
+    "ex": "audio/v-set-ex.mp3"
+   }
+  },
+  {
+   "id": "shoot",
+   "base": "shoot",
+   "past": "shot",
+   "pp": "shot",
+   "ru": "снимать на камеру, стрелять",
+   "ex": "We shot the scene at night.",
+   "exRu": "Мы сняли эту сцену ночью.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-shoot-base.mp3",
+    "past": "audio/v-shoot-past.mp3",
+    "pp": "audio/v-shoot-pp.mp3",
+    "ex": "audio/v-shoot-ex.mp3"
+   }
+  },
+  {
+   "id": "show",
+   "base": "show",
+   "past": "showed",
+   "pp": "shown",
+   "ru": "показывать",
+   "ex": "I showed them the first version.",
+   "exRu": "Я показал им первую версию.",
+   "note": "Третья форма: чаще shown, встречается и showed.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-show-base.mp3",
+    "past": "audio/v-show-past.mp3",
+    "pp": "audio/v-show-pp.mp3",
+    "ex": "audio/v-show-ex.mp3"
+   }
+  },
+  {
+   "id": "sit",
+   "base": "sit",
+   "past": "sat",
+   "pp": "sat",
+   "ru": "сидеть",
+   "ex": "We sat by the window.",
+   "exRu": "Мы сидели у окна.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-sit-base.mp3",
+    "past": "audio/v-sit-past.mp3",
+    "pp": "audio/v-sit-pp.mp3",
+    "ex": "audio/v-sit-ex.mp3"
+   }
+  },
+  {
+   "id": "sleep",
+   "base": "sleep",
+   "past": "slept",
+   "pp": "slept",
+   "ru": "спать",
+   "ex": "I slept well.",
+   "exRu": "Я хорошо спал.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-sleep-base.mp3",
+    "past": "audio/v-sleep-past.mp3",
+    "pp": "audio/v-sleep-pp.mp3",
+    "ex": "audio/v-sleep-ex.mp3"
+   }
+  },
+  {
+   "id": "speak",
+   "base": "speak",
+   "past": "spoke",
+   "pp": "spoken",
+   "ru": "говорить",
+   "ex": "She spoke slowly.",
+   "exRu": "Она говорила медленно.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-speak-base.mp3",
+    "past": "audio/v-speak-past.mp3",
+    "pp": "audio/v-speak-pp.mp3",
+    "ex": "audio/v-speak-ex.mp3"
+   }
+  },
+  {
+   "id": "spend",
+   "base": "spend",
+   "past": "spent",
+   "pp": "spent",
+   "ru": "тратить, проводить время",
+   "ex": "We spent two days there.",
+   "exRu": "Мы провели там два дня.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-spend-base.mp3",
+    "past": "audio/v-spend-past.mp3",
+    "pp": "audio/v-spend-pp.mp3",
+    "ex": "audio/v-spend-ex.mp3"
+   }
+  },
+  {
+   "id": "stand",
+   "base": "stand",
+   "past": "stood",
+   "pp": "stood",
+   "ru": "стоять",
+   "ex": "He stood near the light.",
+   "exRu": "Он стоял рядом со светом.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-stand-base.mp3",
+    "past": "audio/v-stand-past.mp3",
+    "pp": "audio/v-stand-pp.mp3",
+    "ex": "audio/v-stand-ex.mp3"
+   }
+  },
+  {
+   "id": "take",
+   "base": "take",
+   "past": "took",
+   "pp": "taken",
+   "ru": "брать, занимать время",
+   "ex": "It took three hours.",
+   "exRu": "Это заняло три часа.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-take-base.mp3",
+    "past": "audio/v-take-past.mp3",
+    "pp": "audio/v-take-pp.mp3",
+    "ex": "audio/v-take-ex.mp3"
+   }
+  },
+  {
+   "id": "teach",
+   "base": "teach",
+   "past": "taught",
+   "pp": "taught",
+   "ru": "учить кого-то",
+   "ex": "She taught me English.",
+   "exRu": "Она учила меня английскому.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-teach-base.mp3",
+    "past": "audio/v-teach-past.mp3",
+    "pp": "audio/v-teach-pp.mp3",
+    "ex": "audio/v-teach-ex.mp3"
+   }
+  },
+  {
+   "id": "tell",
+   "base": "tell",
+   "past": "told",
+   "pp": "told",
+   "ru": "рассказывать, говорить кому-то",
+   "ex": "He told me a story.",
+   "exRu": "Он рассказал мне историю.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-tell-base.mp3",
+    "past": "audio/v-tell-past.mp3",
+    "pp": "audio/v-tell-pp.mp3",
+    "ex": "audio/v-tell-ex.mp3"
+   }
+  },
+  {
+   "id": "think",
+   "base": "think",
+   "past": "thought",
+   "pp": "thought",
+   "ru": "думать",
+   "ex": "I thought about your idea.",
+   "exRu": "Я думал о твоей идее.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-think-base.mp3",
+    "past": "audio/v-think-past.mp3",
+    "pp": "audio/v-think-pp.mp3",
+    "ex": "audio/v-think-ex.mp3"
+   }
+  },
+  {
+   "id": "understand",
+   "base": "understand",
+   "past": "understood",
+   "pp": "understood",
+   "ru": "понимать",
+   "ex": "I understood the question.",
+   "exRu": "Я понял вопрос.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-understand-base.mp3",
+    "past": "audio/v-understand-past.mp3",
+    "pp": "audio/v-understand-pp.mp3",
+    "ex": "audio/v-understand-ex.mp3"
+   }
+  },
+  {
+   "id": "wear",
+   "base": "wear",
+   "past": "wore",
+   "pp": "worn",
+   "ru": "носить одежду",
+   "ex": "He wore a black jacket.",
+   "exRu": "На нём была чёрная куртка.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-wear-base.mp3",
+    "past": "audio/v-wear-past.mp3",
+    "pp": "audio/v-wear-pp.mp3",
+    "ex": "audio/v-wear-ex.mp3"
+   }
+  },
+  {
+   "id": "win",
+   "base": "win",
+   "past": "won",
+   "pp": "won",
+   "ru": "выигрывать",
+   "ex": "Our team won.",
+   "exRu": "Наша команда выиграла.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-win-base.mp3",
+    "past": "audio/v-win-past.mp3",
+    "pp": "audio/v-win-pp.mp3",
+    "ex": "audio/v-win-ex.mp3"
+   }
+  },
+  {
+   "id": "write",
+   "base": "write",
+   "past": "wrote",
+   "pp": "written",
+   "ru": "писать",
+   "ex": "I wrote a short post.",
+   "exRu": "Я написал короткий пост.",
+   "checked": true,
+   "audio": {
+    "base": "audio/v-write-base.mp3",
+    "past": "audio/v-write-past.mp3",
+    "pp": "audio/v-write-pp.mp3",
+    "ex": "audio/v-write-ex.mp3"
+   }
+  }
+ ]
+}

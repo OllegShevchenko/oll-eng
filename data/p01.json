@@ -1,0 +1,2330 @@
+{
+ "format": "oll-eng-package",
+ "formatVersion": 1,
+ "id": "p01-pilot",
+ "version": "1.0.0",
+ "title": "Пробный урок P01",
+ "course": "pilot",
+ "pilot": true,
+ "knownWords": [
+  "i",
+  "you",
+  "he",
+  "she",
+  "it",
+  "we",
+  "they",
+  "me",
+  "my",
+  "his",
+  "her",
+  "our",
+  "their",
+  "this",
+  "that",
+  "the",
+  "a",
+  "an",
+  "and",
+  "or",
+  "in",
+  "on",
+  "at",
+  "to",
+  "for",
+  "with",
+  "by",
+  "of",
+  "from",
+  "is",
+  "are",
+  "am",
+  "marta",
+  "anna",
+  "tom",
+  "lisa",
+  "ben",
+  "kate",
+  "mum",
+  "good",
+  "them",
+  "some"
+ ],
+ "verbs": {
+  "work": {
+   "s": "works",
+   "past": "worked",
+   "ing": "working"
+  },
+  "live": {
+   "s": "lives",
+   "past": "lived",
+   "ing": "living"
+  },
+  "read": {
+   "s": "reads",
+   "past": "read",
+   "ing": "reading"
+  },
+  "drink": {
+   "s": "drinks",
+   "past": "drank",
+   "ing": "drinking"
+  },
+  "edit": {
+   "s": "edits",
+   "past": "edited",
+   "ing": "editing"
+  },
+  "play": {
+   "s": "plays",
+   "past": "played",
+   "ing": "playing"
+  },
+  "sleep": {
+   "s": "sleeps",
+   "past": "slept",
+   "ing": "sleeping"
+  },
+  "speak": {
+   "s": "speaks",
+   "past": "spoke",
+   "ing": "speaking"
+  },
+  "like": {
+   "s": "likes",
+   "past": "liked",
+   "ing": "liking"
+  },
+  "open": {
+   "s": "opens",
+   "past": "opened",
+   "ing": "opening"
+  },
+  "cook": {
+   "s": "cooks",
+   "past": "cooked",
+   "ing": "cooking"
+  },
+  "listen": {
+   "s": "listens",
+   "past": "listened",
+   "ing": "listening"
+  },
+  "walk": {
+   "s": "walks",
+   "past": "walked",
+   "ing": "walking"
+  },
+  "draw": {
+   "s": "draws",
+   "past": "drew",
+   "ing": "drawing"
+  },
+  "call": {
+   "s": "calls",
+   "past": "called",
+   "ing": "calling"
+  },
+  "start": {
+   "s": "starts",
+   "past": "started",
+   "ing": "starting"
+  },
+  "learn": {
+   "s": "learns",
+   "past": "learned",
+   "ing": "learning"
+  },
+  "help": {
+   "s": "helps",
+   "past": "helped",
+   "ing": "helping"
+  },
+  "need": {
+   "s": "needs",
+   "past": "needed",
+   "ing": "needing"
+  },
+  "travel": {
+   "s": "travels",
+   "past": "traveled",
+   "ing": "traveling"
+  },
+  "love": {
+   "s": "loves",
+   "past": "loved",
+   "ing": "loving"
+  },
+  "close": {
+   "s": "closes",
+   "past": "closed",
+   "ing": "closing"
+  },
+  "eat": {
+   "s": "eats",
+   "past": "ate",
+   "ing": "eating"
+  },
+  "write": {
+   "s": "writes",
+   "past": "wrote",
+   "ing": "writing"
+  },
+  "send": {
+   "s": "sends",
+   "past": "sent",
+   "ing": "sending"
+  },
+  "cost": {
+   "s": "costs",
+   "past": "cost",
+   "ing": "costing"
+  },
+  "talk": {
+   "s": "talks",
+   "past": "talked",
+   "ing": "talking"
+  },
+  "visit": {
+   "s": "visits",
+   "past": "visited",
+   "ing": "visiting"
+  },
+  "meet": {
+   "s": "meets",
+   "past": "met",
+   "ing": "meeting"
+  },
+  "pay": {
+   "s": "pays",
+   "past": "paid",
+   "ing": "paying"
+  },
+  "show": {
+   "s": "shows",
+   "past": "showed",
+   "ing": "showing"
+  },
+  "clean": {
+   "s": "cleans",
+   "past": "cleaned",
+   "ing": "cleaning"
+  },
+  "ride": {
+   "s": "rides",
+   "past": "rode",
+   "ing": "riding"
+  }
+ },
+ "lessons": [
+  {
+   "id": "P01",
+   "version": "1.0.0",
+   "title": "Пробный урок",
+   "topic": "I work / she works",
+   "goal": "Рассказать, чем обычно занимаюсь я и чем обычно занимается другой человек.",
+   "minutes": "30–35",
+   "rule": "present-s",
+   "words": [
+    {
+     "en": "home",
+     "ru": "дом, дома"
+    },
+    {
+     "en": "from home",
+     "ru": "из дома"
+    },
+    {
+     "en": "work",
+     "ru": "работать"
+    },
+    {
+     "en": "live",
+     "ru": "жить"
+    },
+    {
+     "en": "read",
+     "ru": "читать"
+    },
+    {
+     "en": "drink",
+     "ru": "пить"
+    },
+    {
+     "en": "edit",
+     "ru": "монтировать"
+    },
+    {
+     "en": "play",
+     "ru": "играть"
+    },
+    {
+     "en": "sleep",
+     "ru": "спать"
+    },
+    {
+     "en": "speak",
+     "ru": "говорить"
+    },
+    {
+     "en": "like",
+     "ru": "любить, нравиться"
+    },
+    {
+     "en": "open",
+     "ru": "открывать, открываться"
+    },
+    {
+     "en": "cook",
+     "ru": "готовить еду"
+    },
+    {
+     "en": "walk",
+     "ru": "ходить пешком"
+    },
+    {
+     "en": "listen",
+     "ru": "слушать"
+    },
+    {
+     "en": "draw",
+     "ru": "рисовать"
+    },
+    {
+     "en": "studio",
+     "ru": "студия"
+    },
+    {
+     "en": "near",
+     "ru": "рядом с"
+    },
+    {
+     "en": "sea",
+     "ru": "море"
+    },
+    {
+     "en": "park",
+     "ru": "парк"
+    },
+    {
+     "en": "coffee",
+     "ru": "кофе"
+    },
+    {
+     "en": "tea",
+     "ru": "чай"
+    },
+    {
+     "en": "morning",
+     "ru": "утро"
+    },
+    {
+     "en": "evening",
+     "ru": "вечер"
+    },
+    {
+     "en": "night",
+     "ru": "ночь"
+    },
+    {
+     "en": "door",
+     "ru": "дверь"
+    },
+    {
+     "en": "nine",
+     "ru": "девять"
+    },
+    {
+     "en": "ten",
+     "ru": "десять"
+    },
+    {
+     "en": "store",
+     "ru": "магазин"
+    },
+    {
+     "en": "short",
+     "ru": "короткий"
+    },
+    {
+     "en": "video",
+     "ru": "видео"
+    },
+    {
+     "en": "friend",
+     "ru": "друг, подруга"
+    },
+    {
+     "en": "cat",
+     "ru": "кошка"
+    },
+    {
+     "en": "sofa",
+     "ru": "диван"
+    },
+    {
+     "en": "English",
+     "ru": "английский"
+    },
+    {
+     "en": "tennis",
+     "ru": "теннис"
+    },
+    {
+     "en": "camera",
+     "ru": "камера"
+    },
+    {
+     "en": "well",
+     "ru": "хорошо"
+    },
+    {
+     "en": "nearby",
+     "ru": "поблизости"
+    },
+    {
+     "en": "usually",
+     "ru": "обычно"
+    },
+    {
+     "en": "every",
+     "ru": "каждый"
+    },
+    {
+     "en": "day",
+     "ru": "день"
+    },
+    {
+     "en": "week",
+     "ru": "неделя"
+    },
+    {
+     "en": "weekend",
+     "ru": "выходные"
+    },
+    {
+     "en": "music",
+     "ru": "музыка"
+    },
+    {
+     "en": "phone",
+     "ru": "телефон"
+    },
+    {
+     "en": "brother",
+     "ru": "брат"
+    },
+    {
+     "en": "sister",
+     "ru": "сестра"
+    },
+    {
+     "en": "keyboard",
+     "ru": "клавиатура"
+    },
+    {
+     "en": "talk",
+     "ru": "разговаривать"
+    },
+    {
+     "en": "now",
+     "ru": "сейчас, теперь"
+    },
+    {
+     "en": "too",
+     "ru": "тоже"
+    },
+    {
+     "en": "nice",
+     "ru": "здорово"
+    },
+    {
+     "en": "call",
+     "ru": "звонить"
+    },
+    {
+     "en": "class",
+     "ru": "занятие"
+    },
+    {
+     "en": "start",
+     "ru": "начинаться, запускаться"
+    },
+    {
+     "en": "neighbor",
+     "ru": "сосед"
+    },
+    {
+     "en": "travel",
+     "ru": "путешествовать"
+    },
+    {
+     "en": "summer",
+     "ru": "лето"
+    },
+    {
+     "en": "student",
+     "ru": "ученик"
+    },
+    {
+     "en": "learn",
+     "ru": "учить, узнавать"
+    },
+    {
+     "en": "word",
+     "ru": "слово"
+    },
+    {
+     "en": "help",
+     "ru": "помогать"
+    },
+    {
+     "en": "parents",
+     "ru": "родители"
+    },
+    {
+     "en": "program",
+     "ru": "программа"
+    },
+    {
+     "en": "fast",
+     "ru": "быстро"
+    },
+    {
+     "en": "together",
+     "ru": "вместе"
+    },
+    {
+     "en": "need",
+     "ru": "нуждаться, быть нужным"
+    },
+    {
+     "en": "new",
+     "ru": "новый"
+    },
+    {
+     "en": "laptop",
+     "ru": "ноутбук"
+    },
+    {
+     "en": "love",
+     "ru": "любить"
+    },
+    {
+     "en": "mom",
+     "ru": "мама"
+    },
+    {
+     "en": "mother",
+     "ru": "мать"
+    },
+    {
+     "en": "boss",
+     "ru": "начальник"
+    },
+    {
+     "en": "after",
+     "ru": "после"
+    },
+    {
+     "en": "lunch",
+     "ru": "обед"
+    },
+    {
+     "en": "spring",
+     "ru": "весна"
+    },
+    {
+     "en": "client",
+     "ru": "клиент"
+    },
+    {
+     "en": "more",
+     "ru": "больше"
+    },
+    {
+     "en": "time",
+     "ru": "время"
+    },
+    {
+     "en": "city",
+     "ru": "город"
+    },
+    {
+     "en": "next to",
+     "ru": "рядом с"
+    },
+    {
+     "en": "close to",
+     "ru": "близко к"
+    },
+    {
+     "en": "Sunday",
+     "ru": "воскресенье"
+    },
+    {
+     "en": "Monday",
+     "ru": "понедельник"
+    },
+    {
+     "en": "Friday",
+     "ru": "пятница"
+    },
+    {
+     "en": "six",
+     "ru": "шесть"
+    }
+   ],
+   "stages": [
+    {
+     "id": "probe",
+     "name": "Проба",
+     "minutes": 1,
+     "kind": "probe",
+     "lead": "Четыре фразы до объяснения. Без оценки: просто посмотрим, что уже знакомо.",
+     "steps": [
+      {
+       "id": "pr1",
+       "type": "input",
+       "verb": "cook",
+       "ru": "Моя сестра обычно готовит дома.",
+       "text": "My sister usually ___ at home.",
+       "ungraded": true,
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUMAwNGFkw6Q0xOWg0XRVVMTv3EvtK+7b2vtO6330y9oLTst9FMH0UAQke/07yTtOO27bzS/dm/5E8PA0IOHUlNQEwPAxsLA05WDUcjHk8fBV4RCxVPGR9YBAILFkwPQgoFFE8NGA0NAQoKQk4BRUwGGggFQkdURxROH18GTF1PTg1YAQcIQBxcHEgeFV5CAV1WTEtPThpCDA0CTVZMDwYBCh8ZGEgXTBpDTE5aDQFFVUwXDxELHxtOVg1HIx5PHwVeEQsVTUBMDxEXFwpOVg1HHQ8KThFQ"
+      },
+      {
+       "id": "pr2",
+       "type": "input",
+       "verb": "walk",
+       "ru": "Я каждый день хожу на работу пешком.",
+       "text": "I ___ to work every day.",
+       "ungraded": true,
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUYDQBGRzNLT04bRRxMXU9OvL610LfdvNL85b/pT7zSDbTvt9q83f3QQke/07yTtOO27bzS/dm/5E8bDUEOQEVDTE5LEAILTVZMDyxOEA4ABw0RAUcYAx5GRQsRCh4VDQEPHkFOQA1HDxILBQMPX04cTR8eTkdUR00NGUkMAUgfXF0AFRxVQQEcHkdCR00aA0QGC0VVTE5OCgMXGhgJX0cTS09OG0UKTF1PF05ZABYTTVZMDyxMS09OGFQVC0VVTE5ERxMa"
+      },
+      {
+       "id": "pr3",
+       "type": "input",
+       "verb": "call",
+       "ru": "Наши друзья обычно звонят по воскресеньям.",
+       "text": "Our friends usually ___ on Sundays.",
+       "ungraded": true,
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUMDQBBRzNLT04bRRxMXU9OvLm07rbsvNv90L7eT7zR/dC/5r/WvJO11bbjvNb920JHvuG9r7XQRxsECVRJTrfQvNL86L/lv9K8kbTtRwwNAEFLTEtPTgpYCQJFVUxOYhAcRwkeBUgLChRPGR9YBAILFkwPTAkCRwACTH4QAAMOFR8DR0JHTQ0ZSQwBRVVMFw8WHARNVkwPBBsDBgNDXVVfSh8eXwMIHlRNQEwPEwEODAlOF0VMBAABHFgRCxVNEUANRxkPAE5WDR5MEwoUGA9fTkUgGR4NAxwOCgIIXkdCR00YFV0ATF1PThhFABdFEhE="
+      },
+      {
+       "id": "pr4",
+       "type": "input",
+       "verb": "start",
+       "ru": "Занятие обычно начинается в шесть.",
+       "text": "The class usually ___ at six.",
+       "ungraded": true,
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUcGA1fER1FMkBMDxIGHk1WTA+1+bffvNH86r/lv9S8mEW+2b/YvJC10EtPveH8577ZTwUYAUW+2L/SvaC07LfRvND85k4UGw0eWRZARUNMTksQAgtNVkwPMQYCTw8ATBYdRxofGUwJAh5PHxhMFxoUTw0YDRYHH0FOQA1HDxILBQMPX04cTR8eTkdUR00NGUkMAUgfXF0AFRxTQQEcHkdCR00aA0QGC0VVTE5OCgMXGhgJX0cTS09OG0UKTF1PF05ZABYTTVZMDzEGAk8PAEwWHUVDTE5ZHB4CTVZMDwwaRRIR"
+      }
+     ]
+    },
+    {
+     "id": "meaning",
+     "name": "Смысл",
+     "minutes": 3,
+     "steps": [
+      {
+       "id": "m1",
+       "type": "scene",
+       "title": "Кто где работает",
+       "lead": "Прочитай по-русски и подумай, как сказать это по-английски. Потом нажми на фразу.",
+       "pairs": [
+        "m-main"
+       ],
+       "pair": {
+        "a": {
+         "en": "I work from home.",
+         "ru": "Я работаю дома.",
+         "who": "I",
+         "verb": "work",
+         "audio": {
+          "src": "audio/p01-pair1a.mp3",
+          "voice": "computer"
+         }
+        },
+        "b": {
+         "en": "Marta works from home.",
+         "ru": "Марта работает дома.",
+         "who": "Marta",
+         "verb": "works",
+         "audio": {
+          "src": "audio/p01-pair1b.mp3",
+          "voice": "computer"
+         }
+        }
+       }
+      },
+      {
+       "id": "m2",
+       "type": "explain",
+       "title": "Что изменилось",
+       "html": [
+        "Представь, что знакомый хочет узнать, где ты обычно работаешь. Ты говоришь **I work from home**: я работаю дома. Теперь рассказываешь про Марту. **Marta works from home**: Марта работает дома. Работа и место остались теми же. Изменилось, о ком ты говоришь. В этих примерах, когда ты говоришь про него или неё, к слову work добавляется s.",
+        "Сравни **I work** и **she works**. Сначала найди, кто действует. Затем выбери форму слова. Сейчас потренируем только этот выбор."
+       ],
+       "pairs": [
+        {
+         "a": {
+          "en": "I work from home.",
+          "ru": "Я работаю дома.",
+          "who": "I",
+          "verb": "work",
+          "audio": {
+           "src": "audio/p01-pair1a.mp3",
+           "voice": "computer"
+          }
+         },
+         "b": {
+          "en": "Marta works from home.",
+          "ru": "Марта работает дома.",
+          "who": "Marta",
+          "verb": "works",
+          "audio": {
+           "src": "audio/p01-pair1b.mp3",
+           "voice": "computer"
+          }
+         }
+        },
+        {
+         "a": {
+          "en": "I read at night.",
+          "ru": "Я читаю по ночам.",
+          "who": "I",
+          "verb": "read",
+          "audio": {
+           "src": "audio/p01-pair2a.mp3",
+           "voice": "computer"
+          }
+         },
+         "b": {
+          "en": "My friend reads at night.",
+          "ru": "Мой друг читает по ночам.",
+          "who": "My friend",
+          "verb": "reads",
+          "audio": {
+           "src": "audio/p01-pair2b.mp3",
+           "voice": "computer"
+          }
+         }
+        },
+        {
+         "a": {
+          "en": "We live near the park.",
+          "ru": "Мы живём рядом с парком.",
+          "who": "We",
+          "verb": "live",
+          "audio": {
+           "src": "audio/p01-pair3a.mp3",
+           "voice": "computer"
+          }
+         },
+         "b": {
+          "en": "My brother lives near the park.",
+          "ru": "Мой брат живёт рядом с парком.",
+          "who": "My brother",
+          "verb": "lives",
+          "audio": {
+           "src": "audio/p01-pair3b.mp3",
+           "voice": "computer"
+          }
+         }
+        },
+        {
+         "a": {
+          "en": "They play tennis.",
+          "ru": "Они играют в теннис.",
+          "who": "They",
+          "verb": "play",
+          "audio": {
+           "src": "audio/p01-pair4a.mp3",
+           "voice": "computer"
+          }
+         },
+         "b": {
+          "en": "He plays tennis.",
+          "ru": "Он играет в теннис.",
+          "who": "He",
+          "verb": "plays",
+          "audio": {
+           "src": "audio/p01-pair4b.mp3",
+           "voice": "computer"
+          }
+         }
+        },
+        {
+         "a": {
+          "en": "You speak English.",
+          "ru": "Ты говоришь по-английски.",
+          "who": "You",
+          "verb": "speak",
+          "audio": {
+           "src": "audio/p01-pair5a.mp3",
+           "voice": "computer"
+          }
+         },
+         "b": {
+          "en": "She speaks English.",
+          "ru": "Она говорит по-английски.",
+          "who": "She",
+          "verb": "speaks",
+          "audio": {
+           "src": "audio/p01-pair5b.mp3",
+           "voice": "computer"
+          }
+         }
+        },
+        {
+         "a": {
+          "en": "My friends drink coffee.",
+          "ru": "Мои друзья пьют кофе.",
+          "who": "My friends",
+          "verb": "drink",
+          "audio": {
+           "src": "audio/p01-pair6a.mp3",
+           "voice": "computer"
+          }
+         },
+         "b": {
+          "en": "Anna drinks tea.",
+          "ru": "Анна пьёт чай.",
+          "who": "Anna",
+          "verb": "drinks",
+          "audio": {
+           "src": "audio/p01-pair6b.mp3",
+           "voice": "computer"
+          }
+         }
+        }
+       ],
+       "more": [
+        {
+         "a": {
+          "en": "Marta and I work from home.",
+          "ru": "Мы с Мартой работаем дома.",
+          "who": "Marta and I",
+          "verb": "work",
+          "audio": {
+           "src": "audio/p01-pair7a.mp3",
+           "voice": "computer"
+          }
+         },
+         "b": {
+          "en": "Marta works from home.",
+          "ru": "Марта работает дома.",
+          "who": "Marta",
+          "verb": "works",
+          "audio": {
+           "src": "audio/p01-pair7b.mp3",
+           "voice": "computer"
+          }
+         },
+         "note": "«Марта и я» это уже мы, we. Поэтому work без s."
+        },
+        {
+         "a": {
+          "en": "The cats sleep on the sofa.",
+          "ru": "Кошки спят на диване.",
+          "who": "The cats",
+          "verb": "sleep",
+          "audio": {
+           "src": "audio/p01-pair8a.mp3",
+           "voice": "computer"
+          }
+         },
+         "b": {
+          "en": "The cat sleeps on the sofa.",
+          "ru": "Кошка спит на диване.",
+          "who": "The cat",
+          "verb": "sleeps",
+          "audio": {
+           "src": "audio/p01-pair8b.mp3",
+           "voice": "computer"
+          }
+         },
+         "note": "В cats буква s значит «несколько кошек». В sleeps буква s значит «спит она одна». Это две разные s."
+        }
+       ],
+       "confuse": {
+        "title": "Здесь часто путают",
+        "items": [
+         [
+          "She work",
+          "She works",
+          "про неё одну: s нужна"
+         ],
+         [
+          "They works",
+          "They work",
+          "про нескольких: s не нужна"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "swap",
+     "name": "Замена",
+     "minutes": 4,
+     "steps": [
+      {
+       "id": "s1",
+       "type": "swap",
+       "title": "Меняем, кто действует",
+       "lead": "Нажимай по очереди и смотри, что происходит со словом work.",
+       "items": [
+        {
+         "who": "I",
+         "en": "I work from home and drink coffee.",
+         "ru": "Я работаю дома и пью кофе.",
+         "audio": {
+          "src": "audio/p01-sw-i.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "you",
+         "en": "You work from home on Fridays.",
+         "ru": "Ты работаешь дома по пятницам.",
+         "audio": {
+          "src": "audio/p01-sw-you.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "we",
+         "en": "We work from home together.",
+         "ru": "Мы работаем дома вместе.",
+         "audio": {
+          "src": "audio/p01-sw-we.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "they",
+         "en": "They work from home every day.",
+         "ru": "Они работают дома каждый день.",
+         "audio": {
+          "src": "audio/p01-sw-they.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "he",
+         "en": "He works from home and drinks tea.",
+         "ru": "Он работает дома и пьёт чай.",
+         "audio": {
+          "src": "audio/p01-sw-he.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "she",
+         "en": "She works from home on Mondays.",
+         "ru": "Она работает дома по понедельникам.",
+         "audio": {
+          "src": "audio/p01-sw-she.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "it",
+         "en": "It works well.",
+         "ru": "Он хорошо работает (телефон, камера).",
+         "audio": {
+          "src": "audio/p01-sw-it.mp3",
+          "voice": "computer"
+         },
+         "note": "It говорят о вещи или животном: телефон, камера, кошка."
+        },
+        {
+         "who": "Marta",
+         "en": "Marta works from home every day.",
+         "ru": "Марта работает дома каждый день.",
+         "audio": {
+          "src": "audio/p01-sw-marta.mp3",
+          "voice": "computer"
+         },
+         "note": "Марта это она, she. Имя одного человека ведёт себя как he или she."
+        }
+       ]
+      },
+      {
+       "id": "n1",
+       "type": "choice",
+       "topic": "pronoun",
+       "who": {
+        "text": "my cat",
+        "type": "it"
+       },
+       "task": "Каким словом это заменить?",
+       "text": "my cat",
+       "ru": "моя кошка",
+       "options": [
+        "he",
+        "she",
+        "it",
+        "we",
+        "they"
+       ],
+       "answers": [
+        "it"
+       ],
+       "full": "my cat → it",
+       "why": "Одна кошка это it. Про свою любимицу люди говорят и she, но в уроке берём it.",
+       "audio": {
+        "src": "audio/p01-n1.mp3",
+        "voice": "computer"
+       },
+       "speak": false,
+       "hint": "Спроси себя: это один или несколько? Человек или вещь? Есть ли среди них я?",
+       "accept": [
+        "she",
+        "he"
+       ]
+      },
+      {
+       "id": "n2",
+       "type": "choice",
+       "topic": "pronoun",
+       "who": {
+        "text": "my friends",
+        "type": "they"
+       },
+       "task": "Каким словом это заменить?",
+       "text": "my friends",
+       "ru": "мои друзья",
+       "options": [
+        "he",
+        "she",
+        "it",
+        "we",
+        "they"
+       ],
+       "answers": [
+        "they"
+       ],
+       "full": "my friends → they",
+       "why": "Друзей несколько, поэтому they.",
+       "audio": {
+        "src": "audio/p01-n2.mp3",
+        "voice": "computer"
+       },
+       "speak": false,
+       "hint": "Спроси себя: это один или несколько? Человек или вещь? Есть ли среди них я?"
+      },
+      {
+       "id": "n3",
+       "type": "choice",
+       "topic": "pronoun",
+       "who": {
+        "text": "the camera",
+        "type": "it"
+       },
+       "task": "Каким словом это заменить?",
+       "text": "the camera",
+       "ru": "камера",
+       "options": [
+        "he",
+        "she",
+        "it",
+        "we",
+        "they"
+       ],
+       "answers": [
+        "it"
+       ],
+       "full": "the camera → it",
+       "why": "Одна вещь это it.",
+       "audio": {
+        "src": "audio/p01-n3.mp3",
+        "voice": "computer"
+       },
+       "speak": false,
+       "hint": "Спроси себя: это один или несколько? Человек или вещь? Есть ли среди них я?"
+      },
+      {
+       "id": "n4",
+       "type": "choice",
+       "topic": "pronoun",
+       "who": {
+        "text": "my brother",
+        "type": "he"
+       },
+       "task": "Каким словом это заменить?",
+       "text": "my brother",
+       "ru": "мой брат",
+       "options": [
+        "he",
+        "she",
+        "it",
+        "we",
+        "they"
+       ],
+       "answers": [
+        "he"
+       ],
+       "full": "my brother → he",
+       "why": "Один мужчина это he.",
+       "audio": {
+        "src": "audio/p01-n4.mp3",
+        "voice": "computer"
+       },
+       "speak": false,
+       "hint": "Спроси себя: это один или несколько? Человек или вещь? Есть ли среди них я?"
+      },
+      {
+       "id": "n5",
+       "type": "choice",
+       "topic": "pronoun",
+       "who": {
+        "text": "my sister and I",
+        "type": "we"
+       },
+       "task": "Каким словом это заменить?",
+       "text": "my sister and I",
+       "ru": "мы с сестрой",
+       "options": [
+        "he",
+        "she",
+        "it",
+        "we",
+        "they"
+       ],
+       "answers": [
+        "we"
+       ],
+       "full": "my sister and I → we",
+       "why": "Сестра и я вместе это мы, we.",
+       "audio": {
+        "src": "audio/p01-n5.mp3",
+        "voice": "computer"
+       },
+       "speak": false,
+       "hint": "Спроси себя: это один или несколько? Человек или вещь? Есть ли среди них я?"
+      }
+     ]
+    },
+    {
+     "id": "train",
+     "name": "Тренировка",
+     "minutes": 14,
+     "similar": true,
+     "steps": [
+      {
+       "id": "t01",
+       "type": "choice",
+       "who": {
+        "text": "I",
+        "type": "i"
+       },
+       "verb": "work",
+       "ru": "Я работаю дома.",
+       "why": "Говорю о себе, I. Поэтому work.",
+       "answers": [
+        "work"
+       ],
+       "audio": {
+        "src": "audio/p01-t01.mp3",
+        "voice": "computer"
+       },
+       "text": "I ___ at home.",
+       "options": [
+        "work",
+        "works"
+       ],
+       "full": "I work at home."
+      },
+      {
+       "id": "t03",
+       "type": "choice",
+       "who": {
+        "text": "They",
+        "type": "they"
+       },
+       "verb": "live",
+       "ru": "Они живут рядом с морем.",
+       "why": "Их несколько, they. Поэтому live.",
+       "answers": [
+        "live"
+       ],
+       "audio": {
+        "src": "audio/p01-t03.mp3",
+        "voice": "computer"
+       },
+       "text": "They ___ near the sea.",
+       "options": [
+        "live",
+        "lives"
+       ],
+       "full": "They live near the sea."
+      },
+      {
+       "id": "t02",
+       "type": "choice",
+       "who": {
+        "text": "She",
+        "type": "she"
+       },
+       "verb": "work",
+       "ru": "Она работает в студии.",
+       "why": "Говорю про неё одну. Поэтому works.",
+       "answers": [
+        "works"
+       ],
+       "audio": {
+        "src": "audio/p01-t02.mp3",
+        "voice": "computer"
+       },
+       "text": "She ___ in a studio.",
+       "options": [
+        "work",
+        "works"
+       ],
+       "full": "She works in a studio."
+      },
+      {
+       "id": "t04",
+       "type": "choice",
+       "who": {
+        "text": "He",
+        "type": "he"
+       },
+       "verb": "live",
+       "ru": "Он живёт рядом с парком.",
+       "why": "Говорю про него одного. Поэтому lives.",
+       "answers": [
+        "lives"
+       ],
+       "audio": {
+        "src": "audio/p01-t04.mp3",
+        "voice": "computer"
+       },
+       "text": "He ___ near the park.",
+       "options": [
+        "live",
+        "lives"
+       ],
+       "full": "He lives near the park."
+      },
+      {
+       "id": "t06",
+       "type": "input",
+       "who": {
+        "text": "Marta",
+        "type": "she"
+       },
+       "verb": "drink",
+       "ru": "Марта обычно пьёт чай вечером.",
+       "why": "Марта это she. Поэтому drinks.",
+       "answers": [
+        "drinks"
+       ],
+       "audio": {
+        "src": "audio/p01-t06.mp3",
+        "voice": "computer"
+       },
+       "text": "Marta usually ___ tea in the evening.",
+       "full": "Marta usually drinks tea in the evening.",
+       "skip": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t05",
+       "type": "input",
+       "who": {
+        "text": "We",
+        "type": "we"
+       },
+       "verb": "drink",
+       "ru": "Мы пьём кофе каждое утро.",
+       "why": "Мы это we. Поэтому drink.",
+       "answers": [
+        "drink"
+       ],
+       "audio": {
+        "src": "audio/p01-t05.mp3",
+        "voice": "computer"
+       },
+       "text": "We ___ coffee every morning.",
+       "full": "We drink coffee every morning.",
+       "skip": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t09",
+       "type": "input",
+       "who": {
+        "text": "I",
+        "type": "i"
+       },
+       "verb": "edit",
+       "ru": "Я каждую неделю монтирую короткие видео.",
+       "why": "Говорю о себе. Поэтому edit.",
+       "answers": [
+        "edit"
+       ],
+       "audio": {
+        "src": "audio/p01-t09.mp3",
+        "voice": "computer"
+       },
+       "text": "I ___ short videos every week.",
+       "full": "I edit short videos every week.",
+       "skip": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t08",
+       "type": "input",
+       "who": {
+        "text": "The store",
+        "type": "it"
+       },
+       "verb": "open",
+       "ru": "Магазин открывается в десять каждый день.",
+       "why": "Магазин один, это it. Поэтому opens.",
+       "answers": [
+        "opens"
+       ],
+       "audio": {
+        "src": "audio/p01-t08.mp3",
+        "voice": "computer"
+       },
+       "text": "The store ___ at ten every day.",
+       "full": "The store opens at ten every day.",
+       "skip": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t12",
+       "type": "input",
+       "who": {
+        "text": "My cat",
+        "type": "it"
+       },
+       "verb": "sleep",
+       "ru": "Моя кошка обычно спит на диване.",
+       "why": "Кошка одна, это it. Поэтому sleeps.",
+       "answers": [
+        "sleeps"
+       ],
+       "audio": {
+        "src": "audio/p01-t12.mp3",
+        "voice": "computer"
+       },
+       "text": "My cat usually ___ on the sofa.",
+       "full": "My cat usually sleeps on the sofa.",
+       "skip": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t11",
+       "type": "input",
+       "who": {
+        "text": "The cats",
+        "type": "they"
+       },
+       "verb": "sleep",
+       "ru": "Кошки обычно спят на диване.",
+       "why": "Кошек несколько, это they. Поэтому sleep.",
+       "answers": [
+        "sleep"
+       ],
+       "audio": {
+        "src": "audio/p01-t11.mp3",
+        "voice": "computer"
+       },
+       "text": "The cats usually ___ on the sofa.",
+       "full": "The cats usually sleep on the sofa.",
+       "skip": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t10",
+       "type": "input",
+       "who": {
+        "text": "My friend",
+        "type": "he"
+       },
+       "verb": "edit",
+       "ru": "Мой друг каждый день монтирует короткие видео.",
+       "why": "Друг один, это he или she. Поэтому edits.",
+       "answers": [
+        "edits"
+       ],
+       "audio": {
+        "src": "audio/p01-t10.mp3",
+        "voice": "computer"
+       },
+       "text": "My friend ___ short videos every day.",
+       "full": "My friend edits short videos every day.",
+       "skip": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t07",
+       "type": "input",
+       "who": {
+        "text": "You",
+        "type": "you"
+       },
+       "verb": "open",
+       "ru": "Ты каждый день открываешь дверь в девять.",
+       "why": "Говорю тебе, you. Поэтому open.",
+       "answers": [
+        "open"
+       ],
+       "audio": {
+        "src": "audio/p01-t07.mp3",
+        "voice": "computer"
+       },
+       "text": "You ___ the door at nine every day.",
+       "full": "You open the door at nine every day.",
+       "skip": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t13",
+       "type": "transform",
+       "who": {
+        "text": "he",
+        "type": "he"
+       },
+       "verb": "read",
+       "ru": "Он обычно читает по ночам.",
+       "why": "Теперь речь про него. Поэтому reads.",
+       "answers": [
+        "He usually reads at night."
+       ],
+       "audio": {
+        "src": "audio/p01-t13.mp3",
+        "voice": "computer"
+       },
+       "text": "I usually read at night.",
+       "task": "Замени I на he",
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t15",
+       "type": "transform",
+       "who": {
+        "text": "Anna",
+        "type": "she"
+       },
+       "verb": "play",
+       "ru": "Анна играет в теннис.",
+       "why": "Анна это she. Поэтому plays.",
+       "answers": [
+        "Anna plays tennis."
+       ],
+       "audio": {
+        "src": "audio/p01-t15.mp3",
+        "voice": "computer"
+       },
+       "text": "They play tennis.",
+       "task": "Замени they на Anna",
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t14",
+       "type": "transform",
+       "who": {
+        "text": "we",
+        "type": "we"
+       },
+       "verb": "speak",
+       "ru": "Мы говорим по-английски.",
+       "why": "Теперь речь про нас, we. Поэтому speak.",
+       "answers": [
+        "We speak English."
+       ],
+       "audio": {
+        "src": "audio/p01-t14.mp3",
+        "voice": "computer"
+       },
+       "text": "She speaks English.",
+       "task": "Замени she на we",
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t16",
+       "type": "transform",
+       "who": {
+        "text": "they",
+        "type": "they"
+       },
+       "verb": "like",
+       "ru": "Они любят кофе.",
+       "why": "Теперь их несколько, they. Поэтому like.",
+       "answers": [
+        "They like coffee."
+       ],
+       "audio": {
+        "src": "audio/p01-t16.mp3",
+        "voice": "computer"
+       },
+       "text": "Marta likes coffee.",
+       "task": "Замени Marta на they",
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t20",
+       "type": "correct",
+       "who": {
+        "text": "My friends",
+        "type": "they"
+       },
+       "verb": "live",
+       "ru": "Мои друзья живут поблизости.",
+       "why": "Друзей несколько, это they. Поэтому live.",
+       "answers": [
+        "My friends live nearby."
+       ],
+       "audio": {
+        "src": "audio/p01-t20.mp3",
+        "voice": "computer"
+       },
+       "text": "My friends lives nearby.",
+       "keep": "My friends",
+       "hasError": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t19",
+       "type": "correct",
+       "who": {
+        "text": "The camera",
+        "type": "it"
+       },
+       "verb": "work",
+       "ru": "Камера хорошо работает.",
+       "why": "Камера одна, это it. Поэтому works, всё верно.",
+       "answers": [
+        "The camera works well."
+       ],
+       "audio": {
+        "src": "audio/p01-t19.mp3",
+        "voice": "computer"
+       },
+       "text": "The camera works well.",
+       "keep": "The camera",
+       "hasError": false,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t17",
+       "type": "correct",
+       "who": {
+        "text": "He",
+        "type": "he"
+       },
+       "verb": "work",
+       "ru": "Он обычно работает дома.",
+       "why": "Говорю про него одного. Поэтому works.",
+       "answers": [
+        "He usually works from home."
+       ],
+       "audio": {
+        "src": "audio/p01-t17.mp3",
+        "voice": "computer"
+       },
+       "text": "He usually work from home.",
+       "keep": "He",
+       "hasError": true,
+       "note": "Речь о привычке"
+      },
+      {
+       "id": "t18",
+       "type": "correct",
+       "who": {
+        "text": "We",
+        "type": "we"
+       },
+       "verb": "drink",
+       "ru": "Мы пьём чай каждый вечер.",
+       "why": "Мы это we. Поэтому drink, всё верно.",
+       "answers": [
+        "We drink tea every evening."
+       ],
+       "audio": {
+        "src": "audio/p01-t18.mp3",
+        "voice": "computer"
+       },
+       "text": "We drink tea every evening.",
+       "keep": "We",
+       "hasError": false,
+       "note": "Речь о привычке"
+      }
+     ]
+    },
+    {
+     "id": "listen",
+     "name": "Слух",
+     "minutes": 4,
+     "steps": [
+      {
+       "id": "a1",
+       "type": "audio",
+       "who": {
+        "text": "My friend",
+        "type": "he"
+       },
+       "verb": "edit",
+       "ru": "Мой друг каждый день монтирует видео.",
+       "why": "Слышно edits, с s на конце. Значит, друг один.",
+       "answers": [
+        "Об одном друге"
+       ],
+       "audio": {
+        "src": "audio/p01-a1.mp3",
+        "voice": "computer"
+       },
+       "options": [
+        "Об одном друге",
+        "О нескольких друзьях"
+       ],
+       "task": "О ком или о чём эта фраза?",
+       "full": "My friend edits videos every day."
+      },
+      {
+       "id": "a2",
+       "type": "audio",
+       "who": {
+        "text": "My friends",
+        "type": "they"
+       },
+       "verb": "play",
+       "ru": "Мои друзья играют в теннис каждые выходные.",
+       "why": "Слышно friends play, у глагола s нет. Значит, друзей несколько.",
+       "answers": [
+        "О нескольких друзьях"
+       ],
+       "audio": {
+        "src": "audio/p01-a2.mp3",
+        "voice": "computer"
+       },
+       "options": [
+        "Об одном друге",
+        "О нескольких друзьях"
+       ],
+       "task": "О ком или о чём эта фраза?",
+       "full": "My friends play tennis every weekend."
+      },
+      {
+       "id": "a3",
+       "type": "audio",
+       "who": {
+        "text": "The store",
+        "type": "it"
+       },
+       "verb": "open",
+       "ru": "Магазин открывается в девять каждый день.",
+       "why": "Слышно opens, с s на конце. Значит, магазин один.",
+       "answers": [
+        "Об одном магазине"
+       ],
+       "audio": {
+        "src": "audio/p01-a3.mp3",
+        "voice": "computer"
+       },
+       "options": [
+        "Об одном магазине",
+        "О нескольких магазинах"
+       ],
+       "task": "О ком или о чём эта фраза?",
+       "full": "The store opens at nine every day."
+      },
+      {
+       "id": "a4",
+       "type": "audio",
+       "who": {
+        "text": "My brother and I",
+        "type": "we"
+       },
+       "verb": "live",
+       "ru": "Мы с братом живём рядом с морем.",
+       "why": "Слышно and I live. Брат и я это мы, поэтому live без s.",
+       "answers": [
+        "О брате и обо мне"
+       ],
+       "audio": {
+        "src": "audio/p01-a4.mp3",
+        "voice": "computer"
+       },
+       "options": [
+        "Только о брате",
+        "О брате и обо мне"
+       ],
+       "task": "О ком или о чём эта фраза?",
+       "full": "My brother and I live near the sea."
+      },
+      {
+       "id": "d1",
+       "type": "dialog",
+       "topic": "listening",
+       "task": "Послушай разговор. Где спит кошка Бена?",
+       "lines": [
+        {
+         "who": "Ben",
+         "en": "I work from home now.",
+         "ru": "Я теперь работаю дома.",
+         "audio": {
+          "src": "audio/p01-dl1.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "Kate",
+         "en": "Nice! My sister works from home too.",
+         "ru": "Здорово! Моя сестра тоже работает дома.",
+         "audio": {
+          "src": "audio/p01-dl2.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "Ben",
+         "en": "My cat sleeps on my keyboard every day.",
+         "ru": "Моя кошка каждый день спит на моей клавиатуре.",
+         "audio": {
+          "src": "audio/p01-dl3.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "Kate",
+         "en": "Her cats sleep on the sofa. She drinks coffee and talks to them.",
+         "ru": "Её кошки спят на диване. Она пьёт кофе и разговаривает с ними.",
+         "audio": {
+          "src": "audio/p01-dl4.mp3",
+          "voice": "computer"
+         }
+        }
+       ],
+       "options": [
+        "На диване",
+        "На клавиатуре",
+        "На столе"
+       ],
+       "answers": [
+        "На клавиатуре"
+       ],
+       "full": "На клавиатуре",
+       "ru": "Текст с переводом открывается кнопкой «Показать текст».",
+       "why": "Бен говорит: My cat sleeps on my keyboard. На диване спят кошки сестры Кейт.",
+       "speak": false,
+       "hint": "Нажми на отдельную реплику и послушай её ещё раз, можно медленнее."
+      },
+      {
+       "id": "d2",
+       "type": "dialog",
+       "topic": "listening",
+       "task": "Тот же разговор. Кто работает дома?",
+       "lines": [
+        {
+         "who": "Ben",
+         "en": "I work from home now.",
+         "ru": "Я теперь работаю дома.",
+         "audio": {
+          "src": "audio/p01-dl1.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "Kate",
+         "en": "Nice! My sister works from home too.",
+         "ru": "Здорово! Моя сестра тоже работает дома.",
+         "audio": {
+          "src": "audio/p01-dl2.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "Ben",
+         "en": "My cat sleeps on my keyboard every day.",
+         "ru": "Моя кошка каждый день спит на моей клавиатуре.",
+         "audio": {
+          "src": "audio/p01-dl3.mp3",
+          "voice": "computer"
+         }
+        },
+        {
+         "who": "Kate",
+         "en": "Her cats sleep on the sofa. She drinks coffee and talks to them.",
+         "ru": "Её кошки спят на диване. Она пьёт кофе и разговаривает с ними.",
+         "audio": {
+          "src": "audio/p01-dl4.mp3",
+          "voice": "computer"
+         }
+        }
+       ],
+       "options": [
+        "Только Бен",
+        "Бен и сестра Кейт",
+        "Бен и Кейт"
+       ],
+       "answers": [
+        "Бен и сестра Кейт"
+       ],
+       "full": "Бен и сестра Кейт",
+       "ru": "Текст с переводом открывается кнопкой «Показать текст».",
+       "why": "Бен говорит I work from home, а Кейт говорит про сестру: My sister works from home too.",
+       "speak": false,
+       "hint": "Нажми на отдельную реплику и послушай её ещё раз, можно медленнее."
+      },
+      {
+       "id": "y1",
+       "type": "free",
+       "mode": "say",
+       "task": "Скажи вслух по-английски",
+       "situation": "Скажи, что ты каждое утро пьёшь кофе.",
+       "sample": "I drink coffee every morning.",
+       "ru": "Я каждое утро пью кофе.",
+       "why": "Сравни свою фразу с образцом. Главное, форма глагола.",
+       "audio": {
+        "src": "audio/p01-y1.mp3",
+        "voice": "computer"
+       }
+      },
+      {
+       "id": "y2",
+       "type": "free",
+       "mode": "say",
+       "task": "Скажи вслух по-английски",
+       "situation": "Скажи, что твоя подруга Анна живёт рядом с парком.",
+       "sample": "My friend Anna lives near the park.",
+       "ru": "Моя подруга Анна живёт рядом с парком.",
+       "why": "Сравни свою фразу с образцом. Главное, форма глагола.",
+       "audio": {
+        "src": "audio/p01-y2.mp3",
+        "voice": "computer"
+       }
+      },
+      {
+       "id": "y3",
+       "type": "free",
+       "mode": "say",
+       "task": "Скажи вслух по-английски",
+       "situation": "Скажи, что твои друзья говорят по-английски.",
+       "sample": "My friends speak English.",
+       "ru": "Мои друзья говорят по-английски.",
+       "why": "Сравни свою фразу с образцом. Главное, форма глагола.",
+       "audio": {
+        "src": "audio/p01-y3.mp3",
+        "voice": "computer"
+       }
+      }
+     ]
+    },
+    {
+     "id": "self",
+     "name": "О себе",
+     "minutes": 4,
+     "steps": [
+      {
+       "id": "o1",
+       "type": "free",
+       "mode": "own",
+       "about": "me",
+       "task": "Расскажи, что ты обычно делаешь утром",
+       "situation": "Напиши одну фразу. Возьми любой глагол ниже.",
+       "verbs": [
+        "work",
+        "live",
+        "read",
+        "drink",
+        "edit",
+        "play",
+        "sleep",
+        "speak",
+        "cook",
+        "walk",
+        "listen",
+        "draw"
+       ],
+       "sample": "I usually read in the morning.",
+       "ru": "Обычно утром я читаю.",
+       "why": "Проверь себя двумя вопросами: о ком говорю и нужна ли s.",
+       "audio": {
+        "src": "audio/p01-o1.mp3",
+        "voice": "computer"
+       }
+      },
+      {
+       "id": "o2",
+       "type": "free",
+       "mode": "own",
+       "about": "me",
+       "task": "Расскажи, что ты обычно делаешь по работе",
+       "situation": "Напиши одну фразу. Возьми любой глагол ниже.",
+       "verbs": [
+        "work",
+        "live",
+        "read",
+        "drink",
+        "edit",
+        "play",
+        "sleep",
+        "speak",
+        "cook",
+        "walk",
+        "listen",
+        "draw"
+       ],
+       "sample": "I edit videos and draw.",
+       "ru": "Я монтирую видео и рисую.",
+       "why": "Проверь себя двумя вопросами: о ком говорю и нужна ли s.",
+       "audio": {
+        "src": "audio/p01-o2.mp3",
+        "voice": "computer"
+       }
+      },
+      {
+       "id": "o3",
+       "type": "free",
+       "mode": "own",
+       "about": "other",
+       "task": "Расскажи про одного знакомого: чем он или она обычно занимается",
+       "situation": "Напиши одну фразу. Возьми любой глагол ниже.",
+       "verbs": [
+        "work",
+        "live",
+        "read",
+        "drink",
+        "edit",
+        "play",
+        "sleep",
+        "speak",
+        "cook",
+        "walk",
+        "listen",
+        "draw"
+       ],
+       "sample": "My friend Anna cooks every day.",
+       "ru": "Моя подруга Анна готовит каждый день.",
+       "why": "Проверь себя двумя вопросами: о ком говорю и нужна ли s.",
+       "audio": {
+        "src": "audio/p01-o3.mp3",
+        "voice": "computer"
+       }
+      },
+      {
+       "id": "o4",
+       "type": "free",
+       "mode": "own",
+       "about": "other",
+       "task": "Расскажи ещё про одного человека: где живёт или что любит делать",
+       "situation": "Напиши одну фразу. Возьми любой глагол ниже.",
+       "verbs": [
+        "work",
+        "live",
+        "read",
+        "drink",
+        "edit",
+        "play",
+        "sleep",
+        "speak",
+        "cook",
+        "walk",
+        "listen",
+        "draw"
+       ],
+       "sample": "My brother lives in the city and plays tennis.",
+       "ru": "Мой брат живёт в городе и играет в теннис.",
+       "why": "Проверь себя двумя вопросами: о ком говорю и нужна ли s.",
+       "audio": {
+        "src": "audio/p01-o4.mp3",
+        "voice": "computer"
+       }
+      },
+      {
+       "id": "r1",
+       "type": "translate",
+       "who": {
+        "text": "My sister",
+        "type": "she"
+       },
+       "verb": "live",
+       "ru": "Моя сестра живёт рядом с парком.",
+       "why": "Сестра это she. Поэтому lives.",
+       "answers": [
+        "My sister lives near the park.",
+        "My sister lives next to the park.",
+        "My sister lives by the park.",
+        "My sister lives close to the park."
+       ],
+       "audio": {
+        "src": "audio/p01-r1.mp3",
+        "voice": "computer"
+       },
+       "text": "Моя сестра живёт рядом с парком."
+      },
+      {
+       "id": "r2",
+       "type": "translate",
+       "who": {
+        "text": "We",
+        "type": "we"
+       },
+       "verb": "drink",
+       "ru": "Мы пьём кофе по утрам.",
+       "why": "Мы это we. Поэтому drink.",
+       "answers": [
+        "We drink coffee in the morning.",
+        "We drink coffee in the mornings.",
+        "We drink coffee every morning.",
+        "In the morning we drink coffee.",
+        "In the mornings we drink coffee.",
+        "Every morning we drink coffee."
+       ],
+       "audio": {
+        "src": "audio/p01-r2.mp3",
+        "voice": "computer"
+       },
+       "text": "Мы пьём кофе по утрам."
+      },
+      {
+       "id": "r3",
+       "type": "translate",
+       "who": {
+        "text": "My friend",
+        "type": "he"
+       },
+       "verb": "edit",
+       "ru": "Мой друг каждый день монтирует видео.",
+       "why": "Друг один. Поэтому edits.",
+       "answers": [
+        "My friend edits videos every day.",
+        "My friend edits video every day.",
+        "My friend edits a video every day.",
+        "Every day my friend edits videos.",
+        "Every day my friend edits video.",
+        "Every day my friend edits a video."
+       ],
+       "audio": {
+        "src": "audio/p01-r3.mp3",
+        "voice": "computer"
+       },
+       "text": "Мой друг каждый день монтирует видео."
+      },
+      {
+       "id": "g1",
+       "type": "talk",
+       "optional": true,
+       "title": "Голосом в ChatGPT, если хочется",
+       "lead": "Скопируй текст и вставь его в ChatGPT, потом включи голосовой режим. Если голос перебивает или мешает, пропусти: четыре свои фразы выше уже засчитаны как практика.",
+       "copy": "Я тренирую только простые утвердительные фразы о привычках. Давай по одной бытовой ситуации по-русски. Я отвечаю по-английски. Чередуй рассказ о себе, группе и одном другом человеке. Используй work, live, read, drink, edit, play. Всего четыре ситуации. Не требуй слова «готово». Дай мне закончить, не поддакивай в паузах. Если фраза верна, скажи «верно» и дай следующую ситуацию. При ошибке кратко объясни по-русски только выбор окончания и дай повторить. Если не расслышал, переспроси. Не вводи другие правила. После четырёх ситуаций дай одну строку о том, что стоит повторить."
+      }
+     ]
+    },
+    {
+     "id": "check",
+     "name": "Проверка",
+     "minutes": 5,
+     "kind": "check",
+     "lead": "Новые фразы, которых в уроке не было.",
+     "steps": [
+      {
+       "id": "c1",
+       "type": "input",
+       "verb": "travel",
+       "ru": "Мой сосед путешествует каждое лето.",
+       "text": "My neighbor ___ every summer.",
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUbHg1bAAIUTTFADUcZDxZOVg1Hvsa/0r2stdu320y8k7Xat9e80QFFv+q+7ryTRQYCT7zU/d6+308fBEhLTrfwvNL86L/lv9K8kbTtRxseDVsAAhRBTkANRwgSAwBOF0VMKhZMAkgMCQ8NAx4NERwGGQkAXkULEQoeFQ0WGwoCCR4DR0JHTQ0ZSQwBRVVMFw8WHARNVkwPBBsDBgNDXVVfSgxdQkAVXUVDTE5bCgcECk5WDUcNCAIcGVkAHEUSQEwPEgYITVZMVkcaAhcYThdFTCoWTAJIDAkPDQMeD0lORRsVHEhHVEdNBAkPGBM="
+      },
+      {
+       "id": "c2",
+       "type": "input",
+       "verb": "learn",
+       "ru": "Ученики обычно учат десять слов в день.",
+       "text": "The students usually ___ ten words a day.",
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUDCQ1fC0w6Q0xOWg0XRVVMTv3Gv+C/2byQtda31bzS/ddOt9K82fzkvt2/0ryWtOK31bzSAUW/6r7uvJNFGg8KFUINtfG30b3h/Oe+2b/Qva5FAgIOHgIDR0JHTQoZQQlMXU9OOEUAThQbGQhICxoUTxkfWAQCCxZMAEgEHAlPGAlDRRkIHQgfDQROAw4VQg9JTkUOGQhECkxdTxdOXhcNRVVMTkwQCg4AQxwdVEMEXUIBXVZMS09OGkIMDQJNVkwPBgEKHxkYSBdMGkNMTloNAUVVTBcPEQsfG05WDUc6DwpMH1kQCgIBGB8PSU5FGxUcSEdUR00YBEgcTBoS"
+      },
+      {
+       "id": "c3",
+       "type": "input",
+       "verb": "help",
+       "ru": "Том помогает родителям каждые выходные.",
+       "text": "Tom ___ his parents every weekend.",
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUHCQBdFkw6Q0xOWg0XRVVMTv3Hvtm/0Ez86L/lv9JMRQBAR7/zvJO047btvNL92b/kTwQJQRUdSU1ATA8DGwsDTlYNRzoIAkwESAkeFE8EBV5FHgYdCQJZFk4CGQkeVEUZAgoHCUMBQEVDTE5MEAoOAE5WDR5MFB0PThdFTAYaCAVCSh5XXkEPHksDF1xOQA1HGAgGDwkPX05FDAMBXRAaAh1OEQFFTBAHA04XRRVFGwkUWUdUR004A0BHQkdNGBVdAExdT04ESEcTGg=="
+      },
+      {
+       "id": "c4",
+       "type": "transform",
+       "verb": "call",
+       "ru": "Мои родители обычно звонят вечером.",
+       "text": "She usually calls in the evening.",
+       "task": "Замени she на my parents",
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUiFUxdBBwCARgfDRAdEg4AAFRFDQYDAExEC04TBwlMSBMLCQYCCwNHM0tPThtFHExdT068jbXQt9u81PznvtK/17yYtddHv9i8n7XQt9pATPzov+W/0kxZDQseQUy8srXQtuK97v3bvtu+70xOBAILQU5ADUcPEgsFAw9fThxNHx5OR1RHTQ0ZSQwBSB9cXQAGWkkCHF8PSU5FGQMFTgBMXU9OD0IIHhIbCR4PGEJHTRsEQkdURxROGEgdGkVVTE5AHE4XDh4JQxEdRUNMTlkcHgJNVkwPEQYCFk4RUA=="
+      },
+      {
+       "id": "c5",
+       "type": "correct",
+       "verb": "start",
+       "ru": "Эта программа обычно быстро запускается.",
+       "text": "This program usually start fast.",
+       "keep": "This program",
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUU7BAVeRR4VAAseTAhOEhwZDUEJF0ccGA1fER1HCQ0fWUtMOkNMTloNF0VVTE79+r/nv9K8nrTut9+80P3ZvtdPvNL90b7av9xADbTjtu280g0MGklPvPP927/qvu68k7XStuxMH1kEHBMcQk4BRUwPDh8pXxcBFU1WTFkXGwJDTE5MEAoOAE5WDR5MFB0PThdFTAYaCAVCSh5XXkEPGEsDF1xOQA1HGAgGDwkPX05FDAMBXRAaAh1OEQFFTBAHA04XRRVFGwkUWUdUR004BEQWThcdAwtfBANFQ0xOWRweAk1WTA8MGkUSEQ=="
+      },
+      {
+       "id": "c6",
+       "type": "correct",
+       "verb": "travel",
+       "ru": "Лиза и Том путешествуют вместе.",
+       "text": "Lisa and Tom travel together.",
+       "keep": "Lisa and Tom",
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUjBR9MRQ8JC0w4QghOEx0NGkgJThMACwlZDQsVQU4xAUVMEAcVThdFTLf3vekNtdq33bzS/dBCR77hva+10EcbBAlUS0638LzS/Oi/5b/SvJG07UcbHg1bAAJLT7ze/OS/9k+83v3Qv+e/0byTS0xLT04ETBYrFR0DHg9fTgEOAB9ISU5FDhkIRApMXU8XTl4XDUVVTE5MEAoOAEMcHVRDBFlCAV1WTEtPThpCDA0CTVZMDwYBCh8ZGEgXTBpDTE5aDQFFVUwXDxELHxtOVg1HIg4cDUxMCwpHOwMBD0lORRsVHEhHVEdNGARIHEwaEg=="
+      },
+      {
+       "id": "c7",
+       "type": "transform",
+       "verb": "need",
+       "ru": "Ему нужен новый ноутбук.",
+       "text": "We need a new laptop.",
+       "task": "Замени we на he",
+       "note": "Речь о привычке",
+       "sealed": "FE4NQxYZAh0fThdFNUUnCUxDAAsDHEwNDQsLEE8ADV0RARdBTjEBRUwQBxVOF0VMt8282f3avtK+7L2hRb/nv9m9qrTiR7/Tva210Ee/0byYtd230UJM/fq+2b7hva+10LfTve8NCwsCCx9CD0lORQ4ZCEQKTF1PF05eFw1FVUxOTBAKDgBDHB1UQwRYQgFdVkxLT04aQgwNAk1WTA8GAQofGRhIF0waQ0xOWg0BRVVMFw8RCx8bTlYNRwYCTUBMDxEXFwpOVg1HBgJNERE="
+      },
+      {
+       "id": "c8",
+       "type": "translate",
+       "verb": "love",
+       "ru": "Моя мама любит музыку.",
+       "text": "Моя мама любит музыку.",
+       "altVerbs": [
+        "like"
+       ],
+       "sealed": "FE4NQxYZAh0fThdFNUUiFUxACgNHAwMaSBZOChofBU5LTEtPTiFURQMIGwQJX0UCCBkJHw0IGxQGD0IPSU5FIhVMQAoDRwMFB0gWTgoaHwVOS0xLT04hVEUDCBsECV9FAg4ECR8NCBsUBg9CD0lORSIVTEAQA0cDAxpIFk4KGh8FTktMS09OIVRFAxICTABEDgsUTwEZXgwNSU0xQA1HGQ8WTlYNR777v9y8kbXeR77hva+10EccBAkDRb74v9K9oLTst9G80PzmTgsAGgleS0xLT04NWAEHCE1WTFZHHRUMTlYNRw8SCwUDAhVeVkIPVAMIHlRNQEwPEwEODAlOF0VMBAABHFgRCxVNEUANRxkPAE5WDR5MEwoUGA9fTkUiFUxACgNFQ0xOWRweAk1WTA8WBgJNERE="
+      }
+     ]
+    }
+   ],
+   "spares": [
+    {
+     "id": "x1",
+     "type": "input",
+     "who": {
+      "text": "She",
+      "type": "she"
+     },
+     "verb": "cook",
+     "ru": "Она обычно готовит по воскресеньям.",
+     "why": "Про неё одну. Поэтому cooks.",
+     "answers": [
+      "cooks"
+     ],
+     "audio": {
+      "src": "audio/p01-x1.mp3",
+      "voice": "computer"
+     },
+     "text": "She usually ___ on Sundays.",
+     "full": "She usually cooks on Sundays.",
+     "note": "Речь о привычке"
+    },
+    {
+     "id": "x2",
+     "type": "input",
+     "who": {
+      "text": "My brother",
+      "type": "he"
+     },
+     "verb": "walk",
+     "ru": "Мой брат каждый день ходит на работу пешком.",
+     "why": "Брат это he. Поэтому walks.",
+     "answers": [
+      "walks"
+     ],
+     "audio": {
+      "src": "audio/p01-x2.mp3",
+      "voice": "computer"
+     },
+     "text": "My brother ___ to work every day.",
+     "full": "My brother walks to work every day.",
+     "note": "Речь о привычке"
+    },
+    {
+     "id": "x3",
+     "type": "input",
+     "who": {
+      "text": "The phone",
+      "type": "it"
+     },
+     "verb": "work",
+     "ru": "Телефон обычно хорошо работает.",
+     "why": "Телефон один, это it. Поэтому works.",
+     "answers": [
+      "works"
+     ],
+     "audio": {
+      "src": "audio/p01-x3.mp3",
+      "voice": "computer"
+     },
+     "text": "The phone usually ___ well.",
+     "full": "The phone usually works well.",
+     "note": "Речь о привычке"
+    },
+    {
+     "id": "x4",
+     "type": "input",
+     "who": {
+      "text": "Anna",
+      "type": "she"
+     },
+     "verb": "listen",
+     "ru": "Анна каждый вечер слушает музыку.",
+     "why": "Анна это she. Поэтому listens.",
+     "answers": [
+      "listens"
+     ],
+     "audio": {
+      "src": "audio/p01-x4.mp3",
+      "voice": "computer"
+     },
+     "text": "Anna ___ to music every evening.",
+     "full": "Anna listens to music every evening.",
+     "note": "Речь о привычке"
+    },
+    {
+     "id": "x5",
+     "type": "input",
+     "who": {
+      "text": "They",
+      "type": "they"
+     },
+     "verb": "cook",
+     "ru": "Они обычно готовят дома.",
+     "why": "Их несколько. Поэтому cook.",
+     "answers": [
+      "cook"
+     ],
+     "audio": {
+      "src": "audio/p01-x5.mp3",
+      "voice": "computer"
+     },
+     "text": "They usually ___ at home.",
+     "full": "They usually cook at home.",
+     "note": "Речь о привычке"
+    },
+    {
+     "id": "x6",
+     "type": "input",
+     "who": {
+      "text": "My sisters",
+      "type": "they"
+     },
+     "verb": "walk",
+     "ru": "Мои сёстры каждый день гуляют в парке.",
+     "why": "Сестёр несколько, это they. Поэтому walk.",
+     "answers": [
+      "walk"
+     ],
+     "audio": {
+      "src": "audio/p01-x6.mp3",
+      "voice": "computer"
+     },
+     "text": "My sisters ___ in the park every day.",
+     "full": "My sisters walk in the park every day.",
+     "note": "Речь о привычке"
+    },
+    {
+     "id": "x7",
+     "type": "input",
+     "who": {
+      "text": "We",
+      "type": "we"
+     },
+     "verb": "listen",
+     "ru": "Мы каждый вечер слушаем музыку.",
+     "why": "Мы это we. Поэтому listen.",
+     "answers": [
+      "listen"
+     ],
+     "audio": {
+      "src": "audio/p01-x7.mp3",
+      "voice": "computer"
+     },
+     "text": "We ___ to music every evening.",
+     "full": "We listen to music every evening.",
+     "note": "Речь о привычке"
+    },
+    {
+     "id": "x8",
+     "type": "input",
+     "who": {
+      "text": "You",
+      "type": "you"
+     },
+     "verb": "speak",
+     "ru": "Ты каждый день говоришь по-английски.",
+     "why": "Говорю тебе, you. Поэтому speak.",
+     "answers": [
+      "speak"
+     ],
+     "audio": {
+      "src": "audio/p01-x8.mp3",
+      "voice": "computer"
+     },
+     "text": "You ___ English every day.",
+     "full": "You speak English every day.",
+     "note": "Речь о привычке"
+    }
+   ],
+   "followup": {
+    "title": "Четыре фразы на память",
+    "minutes": 2,
+    "steps": [
+     {
+      "id": "f1",
+      "type": "input",
+      "verb": "call",
+      "ru": "Мой начальник обычно звонит после обеда.",
+      "text": "My boss usually ___ after lunch.",
+      "note": "Речь о привычке",
+      "sealed": "FE4NQxYZAh0fThdFNUUMDQBBFkw6Q0xOWg0XRVVMTv34vte+67ydtdW247zR/d2+3U+80v3Rvt+/0UANtOO27bzSDQ0LR7/UvJa11kccBAkDRb74v9K9oLTst9G80PzmTgQOAABeS0xLT04KWAkCRVVMTmAcTgUAHx8NEB0SDgAAVEUNBgMAHw0ECBMKHkxBEAAEB0JOAUVMBhoIBUJHVEcUTh9fBkxdT04NWAEHCEAcXBxICFZBARweR0JHTRoDRAYLRVVMTk4KAxcaGAlfRxNLT04bRQpMXU8XTlkAFhNNVkwPKBdHDQMfXkdCR00YFV0ATF1PTgRIRxMa"
+     },
+     {
+      "id": "f2",
+      "type": "input",
+      "verb": "travel",
+      "ru": "Мои родители путешествуют каждую весну.",
+      "text": "My parents ___ every spring.",
+      "note": "Речь о привычке",
+      "sealed": "FE4NQxYZAh0fThdFNUUbHg1bAAJFMkBMDxIGHk1WTA+1zrfRvNj93b/lv9m8lrXbt9ZMvJm13LfRvNkBRb/qvu68k0UaDwoVQg218bfRveH8577Zv9C9rkUaFQ4aCUFLTEtPTgpYCQJFVUxOYBxOFw4eCUMRHUcbHg1bAAJHChoJXxxOFB8eBUMCQEVDTE5MEAoOAE5WDR5MFB0PThdFTAYaCAVCSh5XXkEKH0sDF1xOQA1HGAgGDwkPX05FDAMBXRAaAh1OEQFFTBAHA04XRRVFGwkUWUdUR00hFQ0VDxUKAhheR0JHTRgVXQBMXU9OGEUAF0USEQ=="
+     },
+     {
+      "id": "f3",
+      "type": "transform",
+      "verb": "need",
+      "ru": "Этому клиенту нужно больше времени.",
+      "text": "I need more time.",
+      "task": "Замени I на this client",
+      "note": "Речь о привычке",
+      "sealed": "FE4NQxYZAh0fThdFNUU7BAVeRQ0LBgkCWUUAAgoIHw0IARUKTBhECAtJTTFADUcZDxZOVg1Hvv2/17yVtdu30r3uDbXQt9u81P3YQke+4b2vtdBHBwlM/d2+3L/UTF4NC0lPvPP927/qvu68k7XStuxMAkgAChRBTkANRw8SCwUDD19OHE0fHk5HVEdNDRlJDAFIH1xdAANdSQIcXw9JTkUZAwVOAExdT04PQggeEhsJHg8YQkdNGwRCR1RHFE4YSB0aRVVMTlkNBxRPDwBEAAATTUBMDxEXFwpOVg1HBgJNERE="
+     },
+     {
+      "id": "f4",
+      "type": "translate",
+      "verb": "work",
+      "ru": "Мы с Томом обычно работаем вместе.",
+      "text": "Мы с Томом обычно работаем вместе.",
+      "sealed": "FE4NQxYZAh0fThdFNUU7AwENBAADTyVMWBYbBgMAFQ0SARUETBhCAgsTBwkeA0dCR005H1gEAgsWTDhCCE4GAQhMZEUZCB0HTFkKCQIbBAlfS0xLT04hSEUPCQtMOEIIThIcGQ1BCRdHGAMeRkUaCAgJGEUAHElNMUANRxkPFk5WDUe+xb/SvJFFvt9PveMNtOO27bzSDRILSU+88/3bv+q+7ryTtdK27EwbQhcFSU1ATA8EGwMGA04XRRVFHB4PD19ORQ4ZCEQKQRdfXUFLUUAKH19OAUVMEQAFD0hHVEdNDwNAFRsTCh5OUElORRgEAw9fThxNGAlVEUxdT044QghOBgEITGRHQkdNGBVdAExdT04bSEcTGg=="
+     }
+    ]
+   }
+  }
+ ]
+}
