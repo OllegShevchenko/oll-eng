@@ -2,7 +2,7 @@
  "format": "oll-eng-package",
  "formatVersion": 1,
  "id": "p01-pilot",
- "version": "1.0.0",
+ "version": "1.1.0",
  "title": "Пробный урок P01",
  "course": "pilot",
  "pilot": true,
@@ -48,7 +48,8 @@
   "mum",
   "good",
   "them",
-  "some"
+  "some",
+  "m"
  ],
  "verbs": {
   "work": {
@@ -220,7 +221,7 @@
  "lessons": [
   {
    "id": "P01",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "title": "Пробный урок",
    "topic": "I work / she works",
    "goal": "Рассказать, чем обычно занимаюсь я и чем обычно занимается другой человек.",
@@ -574,6 +575,14 @@
     {
      "en": "six",
      "ru": "шесть"
+    },
+    {
+     "en": "supermarket",
+     "ru": "супермаркет"
+    },
+    {
+     "en": "ocean",
+     "ru": "океан"
     }
    ],
    "stages": [
@@ -1577,46 +1586,48 @@
         "text": "My friend",
         "type": "he"
        },
-       "verb": "edit",
-       "ru": "Мой друг каждый день монтирует видео.",
-       "why": "Слышно edits, с s на конце. Значит, друг один.",
+       "verb": "work",
+       "ru": "Мой друг работает в супермаркете.",
+       "why": "Слышно works, с s на конце. Значит, друг один.",
        "answers": [
         "Об одном друге"
        ],
        "audio": {
-        "src": "audio/p01-a1.mp3",
-        "voice": "computer"
+        "src": "audio/ck-1018405.mp3",
+        "voice": "human",
+        "credit": "Charles Kelly, CC BY-NC-ND 3.0"
        },
        "options": [
         "Об одном друге",
         "О нескольких друзьях"
        ],
        "task": "О ком или о чём эта фраза?",
-       "full": "My friend edits videos every day."
+       "full": "My friend works at a supermarket."
       },
       {
        "id": "a2",
        "type": "audio",
        "who": {
-        "text": "My friends",
+        "text": "My parents",
         "type": "they"
        },
-       "verb": "play",
-       "ru": "Мои друзья играют в теннис каждые выходные.",
-       "why": "Слышно friends play, у глагола s нет. Значит, друзей несколько.",
+       "verb": "live",
+       "ru": "Мои родители живут рядом с океаном.",
+       "why": "Слышно parents live, у глагола s нет. Значит, речь о двоих.",
        "answers": [
-        "О нескольких друзьях"
+        "О нескольких людях"
        ],
        "audio": {
-        "src": "audio/p01-a2.mp3",
-        "voice": "computer"
+        "src": "audio/ck-1046027.mp3",
+        "voice": "human",
+        "credit": "Charles Kelly, CC BY-NC-ND 3.0"
        },
        "options": [
-        "Об одном друге",
-        "О нескольких друзьях"
+        "Об одном человеке",
+        "О нескольких людях"
        ],
        "task": "О ком или о чём эта фраза?",
-       "full": "My friends play tennis every weekend."
+       "full": "My parents live near the ocean."
       },
       {
        "id": "a3",
@@ -1626,21 +1637,22 @@
         "type": "it"
        },
        "verb": "open",
-       "ru": "Магазин открывается в девять каждый день.",
+       "ru": "Магазин открывается в девять утра.",
        "why": "Слышно opens, с s на конце. Значит, магазин один.",
        "answers": [
         "Об одном магазине"
        ],
        "audio": {
-        "src": "audio/p01-a3.mp3",
-        "voice": "computer"
+        "src": "audio/ck-19378.mp3",
+        "voice": "human",
+        "credit": "Charles Kelly, CC BY-NC-ND 3.0"
        },
        "options": [
         "Об одном магазине",
         "О нескольких магазинах"
        ],
        "task": "О ком или о чём эта фраза?",
-       "full": "The store opens at nine every day."
+       "full": "The store opens at 9 a.m."
       },
       {
        "id": "a4",
@@ -1787,11 +1799,12 @@
        "task": "Скажи вслух по-английски",
        "situation": "Скажи, что ты каждое утро пьёшь кофе.",
        "sample": "I drink coffee every morning.",
-       "ru": "Я каждое утро пью кофе.",
+       "ru": "Я пью кофе каждое утро.",
        "why": "Сравни свою фразу с образцом. Главное, форма глагола.",
        "audio": {
-        "src": "audio/p01-y1.mp3",
-        "voice": "computer"
+        "src": "audio/ck-679788.mp3",
+        "voice": "human",
+        "credit": "Charles Kelly, CC BY-NC-ND 3.0"
        }
       },
       {
@@ -1799,13 +1812,14 @@
        "type": "free",
        "mode": "say",
        "task": "Скажи вслух по-английски",
-       "situation": "Скажи, что твоя подруга Анна живёт рядом с парком.",
-       "sample": "My friend Anna lives near the park.",
-       "ru": "Моя подруга Анна живёт рядом с парком.",
+       "situation": "Скажи про друга: он играет в теннис каждый день. Начни с he.",
+       "sample": "He plays tennis every day.",
+       "ru": "Он играет в теннис каждый день.",
        "why": "Сравни свою фразу с образцом. Главное, форма глагола.",
        "audio": {
-        "src": "audio/p01-y2.mp3",
-        "voice": "computer"
+        "src": "audio/ck-22129.mp3",
+        "voice": "human",
+        "credit": "Charles Kelly, CC BY-NC-ND 3.0"
        }
       },
       {
@@ -1813,13 +1827,14 @@
        "type": "free",
        "mode": "say",
        "task": "Скажи вслух по-английски",
-       "situation": "Скажи, что твои друзья говорят по-английски.",
-       "sample": "My friends speak English.",
-       "ru": "Мои друзья говорят по-английски.",
+       "situation": "Скажи про друзей: они живут поблизости. Начни с they.",
+       "sample": "They live nearby.",
+       "ru": "Они живут поблизости.",
        "why": "Сравни свою фразу с образцом. Главное, форма глагола.",
        "audio": {
-        "src": "audio/p01-y3.mp3",
-        "voice": "computer"
+        "src": "audio/ck-22419.mp3",
+        "voice": "human",
+        "credit": "Charles Kelly, CC BY-NC-ND 3.0"
        }
       }
      ]

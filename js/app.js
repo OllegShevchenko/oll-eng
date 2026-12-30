@@ -2,7 +2,7 @@ import * as E from './engine.js';
 import * as P from './package.js';
 import * as S from './store.js';
 import * as A from './audio.js';
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
 const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const md = s => h(s).replace(/\*\*(.+?)\*\*/g, '<strong class="en">$1</strong>');
